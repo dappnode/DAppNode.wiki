@@ -1,7 +1,7 @@
 # dappNode is an infrastructure to run dapps
 While you can run dappNode on a virtual machine, we **highly encourage you to run dappNode on your own physical server**. The intention of dappNode is to create a strong network of decentralized severs. Running dappNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started on a VM.
 
-## How to install dappNode on a VM
+# How to install dappNode on a VM:
 
 For this example we'll be installing dappNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process will be similar for any VM.
 
@@ -45,7 +45,7 @@ Once you have dappNode installed, it's time to set up your provisioning user.
 The chain will take some time to synchronize. 
 
 
-## Connect to your dappNode:
+# How to connect to your dappNode:
 
 ### 1.) Check your server's IP address:
 `if config`
@@ -62,10 +62,9 @@ The chain will take some time to synchronize.
 
 ### 7.) Select VPN and click Connect. 
 
-### 8.) Now you can do things from your VPN, such as connect to IPFS.
-To go to IPFS, enter ips.eth:5001/webui into a browser like Chrome. 
-
-Or you can go to Parity. Enter parity.eth:8180 in your browser. 
+### 8.) Now you can do things from your VPN. For example:
+* Go to IPFS by entering **ips.eth:5001/webui** into your browser.
+* Go to Parity by entering **parity.eth:8180** into your browser. 
 
 ***
 
