@@ -65,7 +65,7 @@ The chain will take some time to synchronize.
 ### 8.) Now you can do things from your VPN. For example:
 * Go to IPFS by entering **ips.eth:5001/webui** into your browser.
 * Go to Parity by entering **parity.eth:8180** into your browser. 
-   Click on Node Status to see the status of your node. 
+   Click on **Node Status** to view the status of your node. 
 
 ***
 
