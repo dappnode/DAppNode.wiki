@@ -24,9 +24,9 @@ For this example we'll be installing dappNode on a [Digital Ocean](https://www.d
 
 Once you have dappNode installed, it's time to set up your provisioning user. 
 
-**Provisioning user:** Enter a username for your first user. 
+**Provisioning user:** Enter a username for your provisioning user. 
   
-**Provisioning password:** Enter a password for your first user. 
+**Provisioning password:** Enter a password for your provisioning user. 
   
 **Continue on installation?** Use your arrow keys to select 'yes.'  
 
@@ -37,5 +37,13 @@ Once you have dappNode installed, it's time to set up your provisioning user.
 ### 7.) Now that the system has started, you can check to see that all the systems are running:
 
 `dps ps`
-  
+
+### 8.) Check the state of the chain:
+
+`docker logs -t dps_core-chain`
+
+Now we need to wait until the chain is synchronized. 
+
+***
+
 ### **Questions?** Reach out to us in the [dappNode Riot room](https://riot.im/app/#/room/!mkralmUroXnXcRlisI:matrix.org).
