@@ -34,15 +34,38 @@ Once you have dappNode installed, it's time to set up your provisioning user.
 
 `dps start`
   
-### 7.) Now that the system has started, you can check to see that all the systems are running:
+### 7.) You're done! Now that the system has started, you can check to see that all the systems are running:
 
 `dps ps`
 
-### 8.) Check the state of the chain:
+### 8.) You can check the state of the chain:
 
 `docker logs -t dps_core-chain`
 
-Now we need to wait until the chain is synchronized. 
+The chain will take some time to synchronize. 
+
+
+## Connect to your dappNode:
+
+### 1.) Check your server's IP address:
+`if config`
+
+### 2.) Enter the IP address into your browser. 
+
+### 3.) Login with the username and password you created. 
+
+### 4.) Download the VPN config file. Currently it is only available for Mac and iOS devices. 
+
+### 5.) Install the VPN. 
+
+### 6.) Go to Network from System Preferences.
+
+### 7.) Select VPN and click Connect. 
+
+### 8.) Now you can do things from your VPN, such as connect to IPFS.
+To go to IPFS, enter ips.eth:5001/webui into a browser like Chrome. 
+
+Or you can go to Parity. Enter parity.eth:8180 in your browser. 
 
 ***
 
