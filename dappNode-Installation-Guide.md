@@ -45,6 +45,9 @@ Once you have dappNode installed, it's time to set up your provisioning user.
 The chain will take some time to synchronize. 
 
 
+***
+
+
 # How to connect to your dappNode:
 
 ### 1.) Check your server's IP address:
