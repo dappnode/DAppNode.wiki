@@ -56,7 +56,7 @@ The chain will take some time to synchronize.
 
 ### 1.) Check your dappNode's IP address:
 `if config`
-Navegate to `http://checkip.dyndns.org`
+Navigate to `http://checkip.dyndns.org`
 
 ### 2.) Enter the IP address into the browser of the device you want to connect. 
 
