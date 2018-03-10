@@ -75,7 +75,3 @@ Navigate to `http://checkip.dyndns.org`
 * Go to IPFS by entering `ips.eth:5001/webui` into your browser.
 * Go to Parity by entering `parity.eth:8180` into your browser. 
    Click on **Node Status** to view the status of your node. 
-
-***
-
-### **Questions?** Reach out to us in the [dappNode Riot room](https://riot.im/app/#/room/!mkralmUroXnXcRlisI:matrix.org).
