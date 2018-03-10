@@ -1,1 +1,1 @@
-# Wellcome to the DAPPNODE Wiki
+# Welcome to the DappNode Wiki
