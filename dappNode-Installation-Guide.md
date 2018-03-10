@@ -58,7 +58,7 @@ The chain will take some time to synchronize.
 `if config`
 Navegate to `http://checkip.dyndns.org`
 
-### 2.) Enter the IP address into the browserof the device you want to connect. 
+### 2.) Enter the IP address into the browser of the device you want to connect. 
 
 ### 3.) Login with the username and password you created. 
 
@@ -72,8 +72,8 @@ Navegate to `http://checkip.dyndns.org`
 
 ### 8.) Now you can do things from your VPN. For example:
 * Navigate to a decentralised web: `http://baylina.eth`
-* Go to IPFS by entering **ips.eth:5001/webui** into your browser.
-* Go to Parity by entering **parity.eth:8180** into your browser. 
+* Go to IPFS by entering `ips.eth:5001/webui` into your browser.
+* Go to Parity by entering `parity.eth:8180` into your browser. 
    Click on **Node Status** to view the status of your node. 
 
 ***
