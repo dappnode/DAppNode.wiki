@@ -1,13 +1,13 @@
-# dappNode is an infrastructure to run dapps
-While you can run dappNode on a virtual machine, we **highly encourage you to run dappNode on your own physical server**. The intention of dappNode is to create a strong network of decentralized severs. Running dappNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VM.
+# DappNode is an infrastructure to run dapps
+While you can run DappNode on a virtual machine, we **highly encourage you to run DappNode on your own physical server**. The intention of DappNode is to create a strong network of decentralized severs. Running DappNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VM.
 
-# How to install dappNode on your own hardware:
+# How to install DappNode on your own hardware:
 
 -- TODO --
 
-# How to install dappNode on a VM:
+# How to install DappNode on a VM:
 
-For this example we'll be installing dappNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process will be similar for any VM.
+For this example we'll be installing DappNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process will be similar for any VM.
 
 ### 1.) Create a 4gb+ Ubuntu 16.04.4 x64 droplet on Digital Ocean by [following their official documentation](https://www.digitalocean.com/community/tutorials/how-to-create-your-first-digitalocean-droplet).
 
@@ -20,13 +20,13 @@ For this example we'll be installing dappNode on a [Digital Ocean](https://www.d
 `curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -`  
 `sudo apt-get install -y nodejs`
 
-### 5.) Install dappNode:
+### 5.) Install DappNode:
 `npm install -g dps_installer`  
 `dps init`
 
 <screenshot here>
 
-Once you have dappNode installed, it's time to set up your provisioning user. 
+Once you have DappNode installed, it's time to set up your provisioning user. 
 
 **Provisioning user:** Enter a username for your provisioning user. 
   
@@ -54,7 +54,7 @@ The chain will take some time to synchronize.
 
 # How to connect a device to your dappNode:
 
-### 1.) Check your dappNode's IP address:
+### 1.) Check your DappNode's IP address:
 `if config`
 Navigate to `http://checkip.dyndns.org`
 
