@@ -1,5 +1,9 @@
 # dappNode is an infrastructure to run dapps
-While you can run dappNode on a virtual machine, we **highly encourage you to run dappNode on your own physical server**. The intention of dappNode is to create a strong network of decentralized severs. Running dappNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started on a VM.
+While you can run dappNode on a virtual machine, we **highly encourage you to run dappNode on your own physical server**. The intention of dappNode is to create a strong network of decentralized severs. Running dappNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VM.
+
+# How to install dappNode on your own hardware:
+
+-- TODO --
 
 # How to install dappNode on a VM:
 
@@ -48,12 +52,13 @@ The chain will take some time to synchronize.
 ***
 
 
-# How to connect to your dappNode:
+# How to connect a device to your dappNode:
 
-### 1.) Check your server's IP address:
+### 1.) Check your dappNode's IP address:
 `if config`
+Navegate to `http://checkip.dyndns.org`
 
-### 2.) Enter the IP address into your browser. 
+### 2.) Enter the IP address into the browserof the device you want to connect. 
 
 ### 3.) Login with the username and password you created. 
 
@@ -66,6 +71,7 @@ The chain will take some time to synchronize.
 ### 7.) Select VPN and click Connect. 
 
 ### 8.) Now you can do things from your VPN. For example:
+* Navigate to a decentralised web: `http://baylina.eth`
 * Go to IPFS by entering **ips.eth:5001/webui** into your browser.
 * Go to Parity by entering **parity.eth:8180** into your browser. 
    Click on **Node Status** to view the status of your node. 
