@@ -71,7 +71,11 @@ Navigate to `http://checkip.dyndns.org`
 ### 7.) Select VPN and click Connect. 
 
 ### 8.) Now you can do things from your VPN. For example:
-* Navigate to a decentralised web: `http://baylina.eth`
+* Navigate to a decentralised web: [http://baylina.eth](http://baylina.eth)
 * Go to IPFS by entering `ips.eth:5001/webui` into your browser.
 * Go to Parity by entering `parity.eth:8180` into your browser. 
    Click on **Node Status** to view the status of your node. 
+
+### 9.) Provide feedback.
+* Connect to [riot channel](https://matrix.to/#/#dappnode:matrix.org) and let us know your experience on installing DAPPNODE.
+* Make a tweet mentioning @dappnode !
