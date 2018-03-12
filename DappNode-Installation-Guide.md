@@ -57,6 +57,8 @@ The chain will take some time to synchronize.
 ### 1.) Connect to your server entering directly the IP address of the new generated VPS.
 You can obtain this address in the VPS provider Administration Panel  
 
+![](https://preview.ibb.co/cXFWf7/Where_To_Find_Your_IP_digitalocean.jpg)
+
 ### 2.) Login with the username and password you created. 
 
 ### 3.) Download the VPN config file. Currently it is only available for Mac and iOS devices. 
