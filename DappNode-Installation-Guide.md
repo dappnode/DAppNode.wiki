@@ -44,7 +44,7 @@ Once you have DappNode installed, it's time to set up your provisioning user.
 
 ### 8.) You can check the state of the chain:
 
-`docker logs -t dps_core-chain`
+`docker logs -t dps-core_chain`
 
 The chain will take some time to synchronize. 
 
