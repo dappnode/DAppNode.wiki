@@ -57,7 +57,7 @@ The chain will take some time to synchronize.
 ### 1.) Connect to your server entering directly the IP address of the new generated VPS.
 You can obtain this address in the VPS provider Administration Panel  
 
-![](https://preview.ibb.co/kZghnn/Where_To_Find_Your_IP_digitalocean_min_3.jpg)
+![](https://raw.githubusercontent.com/dappnode/Dappnode/1f2a41ef743f9c54e1fecc8caf83bc4a24cbaa03/doc/WhereToFindYourIPonDigitalocean.jpg)
 
 ### 2.) Login with the username and password you created. 
 
