@@ -77,5 +77,5 @@ You can obtain this address in the VPS provider Administration Panel
 
 ### 8.) Please provide feedback.
 Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. Please message us with questions, suggestions, or to confirm you got DappNode set up: 
-* Connect to the [Riot channel](https://matrix.to/#/#dappnode:matrix.org) and let us know your experience on installing DAPPNODE.
+* Message us in our [Riot channel](https://matrix.to/#/#dappnode:matrix.org)
 * Make a tweet mentioning @dappnode !
