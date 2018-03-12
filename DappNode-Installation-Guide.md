@@ -76,5 +76,5 @@ You can obtain this address in the VPS provider Administration Panel
    Click on **Node Status** to view the status of your node. 
 
 ### 8.) Provide feedback.
-* Connect to [riot channel](https://matrix.to/#/#dappnode:matrix.org) and let us know your experience on installing DAPPNODE.
+* Connect to the [Riot channel](https://matrix.to/#/#dappnode:matrix.org) and let us know your experience on installing DAPPNODE.
 * Make a tweet mentioning @dappnode !
