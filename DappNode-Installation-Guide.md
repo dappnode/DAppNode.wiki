@@ -75,6 +75,7 @@ You can obtain this address in the VPS provider Administration Panel
 * Go to Parity by entering `parity.eth:8180` into your browser. 
    Click on **Node Status** to view the status of your node. 
 
-### 8.) Provide feedback.
+### 8.) Please provide feedback.
+Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. 
 * Connect to the [Riot channel](https://matrix.to/#/#dappnode:matrix.org) and let us know your experience on installing DAPPNODE.
 * Make a tweet mentioning @dappnode !
