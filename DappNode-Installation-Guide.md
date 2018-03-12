@@ -5,9 +5,9 @@ While you can run DappNode on a virtual machine, we **highly encourage you to ru
 
 -- TODO --
 
-# How to install DappNode on a VM:
+# How to install DappNode on a Virtua Machine (VPS):
 
-For this example we'll be installing DappNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process will be similar for any VM.
+For this example we'll be installing DappNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other VPS provider like AWS, Azure, etc.
 
 ### 1.) Create a 4gb+ Ubuntu 16.04.4 x64 droplet on Digital Ocean by [following their official documentation](https://www.digitalocean.com/community/tutorials/how-to-create-your-first-digitalocean-droplet).
 
@@ -54,28 +54,25 @@ The chain will take some time to synchronize.
 
 # How to connect a device to your dappNode:
 
-### 1.) Check your DappNode's IP address:
-`if config`
-Navigate to `http://checkip.dyndns.org`
+### 1.) Connect to your server entering directly the IP address of the new generated VPS.
+You can obtain this address in the VPS provider Administration Panel  
 
-### 2.) Enter the IP address into the browser of the device you want to connect. 
+### 2.) Login with the username and password you created. 
 
-### 3.) Login with the username and password you created. 
+### 3.) Download the VPN config file. Currently it is only available for Mac and iOS devices. 
 
-### 4.) Download the VPN config file. Currently it is only available for Mac and iOS devices. 
+### 4.) Install the VPN. 
 
-### 5.) Install the VPN. 
+### 5.) Go to Network from System Preferences.
 
-### 6.) Go to Network from System Preferences.
+### 6.) Select VPN and click Connect. 
 
-### 7.) Select VPN and click Connect. 
-
-### 8.) Now you can do things from your VPN. For example:
+### 7.) Now you can do things from your VPN. For example:
 * Navigate to a decentralised web: [http://baylina.eth](http://baylina.eth)
 * Go to IPFS by entering `ips.eth:5001/webui` into your browser.
 * Go to Parity by entering `parity.eth:8180` into your browser. 
    Click on **Node Status** to view the status of your node. 
 
-### 9.) Provide feedback.
+### 8.) Provide feedback.
 * Connect to [riot channel](https://matrix.to/#/#dappnode:matrix.org) and let us know your experience on installing DAPPNODE.
 * Make a tweet mentioning @dappnode !
