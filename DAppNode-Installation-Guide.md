@@ -1,13 +1,13 @@
-# DappNode is an infrastructure to run dapps
-While you can run DappNode on a virtual machine, we **highly encourage you to run DappNode on your own physical server**. The intention of DappNode is to create a strong network of decentralized severs. Running DappNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VM.
+# DAppNode is an infrastructure to run dapps
+While you can run DAppNode on a virtual machine, we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual machines defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VM.
 
-# How to install DappNode on your own hardware:
+# How to install DAppNode on your own hardware:
 
 -- TODO --
 
-# How to install DappNode on a Virtual Machine (VPS):
+# How to install DAppNode on a Virtual Machine (VPS):
 
-For this example we'll be installing DappNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other VPS provider like AWS, Azure, etc.
+For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other VPS provider like AWS, Azure, etc.
 
 ### 1.) Create a 4gb+ Ubuntu 16.04.4 x64 droplet on Digital Ocean by [following their official documentation](https://www.digitalocean.com/community/tutorials/how-to-create-your-first-digitalocean-droplet).
 
@@ -20,13 +20,13 @@ For this example we'll be installing DappNode on a [Digital Ocean](https://www.d
 `curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -`  
 `sudo apt-get install -y nodejs`
 
-### 5.) Install DappNode:
+### 5.) Install DAppNode:
 `npm install -g dps_installer`  
 `dps init`
 
 <screenshot here>
 
-Once you have DappNode installed, it's time to set up your provisioning user. 
+Once you have DAppNode installed, it's time to set up your provisioning user. 
 
 **Provisioning user:** Enter a username for your provisioning user. 
   
@@ -52,7 +52,7 @@ The chain will take some time to synchronize.
 ***
 
 
-# How to connect a device to your dappNode:
+# How to connect a device to your DAppNode:
 
 ### 1.) Connect to your server entering directly the IP address of the new generated VPS.
 You can obtain this address in the VPS provider Administration Panel  
@@ -70,12 +70,12 @@ You can obtain this address in the VPS provider Administration Panel
 ### 6.) Select VPN and click Connect. 
 
 ### 7.) Now you can do things from your VPN. For example:
-* Navigate to a decentralised web: [http://baylina.eth](http://baylina.eth)
+* Navigate to a decentralized web: [http://baylina.eth](http://baylina.eth)
 * Go to IPFS by entering `ips.eth:5001/webui` into your browser.
 * Go to Parity by entering `parity.eth:8180` into your browser. 
    Click on **Node Status** to view the status of your node. 
 
 ### 8.) Let us know how it went!
-Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. Please message us with questions, suggestions, or just to confirm you got your DappNode set up: 
-* Message us in our [Riot channel](https://matrix.to/#/#dappnode:matrix.org)
+Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. Please message us with questions, suggestions, or just to confirm you got your DAppNode set up: 
+* Message us in our [Riot channel](https://riot.im/app/#/room/#dappnode:matrix.org)
 * Make a tweet mentioning [@dappnode](https://twitter.com/dappnode) !
