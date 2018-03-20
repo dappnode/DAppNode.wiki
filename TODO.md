@@ -1,8 +1,7 @@
 TODO DAPPNIDE FOR MVP (Lunch)
 ====
 ## Generic
-
-* [ ] How to contribute documenttion.  ( @Cleo )
+* [ ] How to contribute documentation.  (@c1e0)
 * [ ] Develop the first applications 
     * [ ] Swarm City
     * [ ] Giveth
@@ -10,12 +9,11 @@ TODO DAPPNIDE FOR MVP (Lunch)
     * [ ] Aragon
     * [ ] Ropsten/kovan/Rinkeby
     * [ ] Bridge
-* [ ] Videos for installation (@cleo)
+* [ ] Videos for installation (@c1e0)
 * [ ] Branding (@nuria)
 
 
-## VPN
-
+## DNP_VPN
 * [ ] insertUser and deleteUser Script ( @alex )
 * [ ] Migrate script `run.sh` to nodeJS ( @alex )
 * [ ] Crossbar API in the backend. ( @d3 )
