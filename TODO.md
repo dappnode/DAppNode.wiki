@@ -21,7 +21,7 @@
 ## VPN_OTP_WEB
 * [ ] Final review and publish  (@liondapp)
 
-## DNP_PROVISIONING (DNP_ADMINUI¿?)
+## DNP_PROVISIONING (DNP_ADMINUI?)
 * [ ] Main Menu (@liondapp)
 * [ ] Install package module (@liondapp)
 * [ ] Integrate and test user admins module (@liondapp)
