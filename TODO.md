@@ -1,7 +1,6 @@
-TODO DAPPNIDE FOR MVP (Lunch)
-====
+# TODO DAPPNODE FOR MVP (alpha release)
 ## Generic
-* [ ] How to contribute documentation.  (@c1e0)
+* [ ] How to contribute documentation. (@c1e0)
 * [ ] Develop the first applications 
     * [ ] Swarm City
     * [ ] Giveth
@@ -12,66 +11,58 @@ TODO DAPPNIDE FOR MVP (Lunch)
 * [ ] Videos for installation (@c1e0)
 * [ ] Branding (@nuria)
 
-
 ## DNP_VPN
-* [ ] insertUser and deleteUser Script ( @alex )
-* [ ] Migrate script `run.sh` to nodeJS ( @alex )
-* [ ] Crossbar API in the backend. ( @d3 )
-* [ ] Documentation in all API ( @d3 )
-* [ ] PAM Module ( @d3 )
+* [ ] insertUser and deleteUser Script (@mex20)
+* [ ] Migrate script `run.sh` to nodeJS (@mex20)
+* [ ] Crossbar API in the backend (@d3)
+* [ ] Documentation in all API (@d3)
+* [ ] PAM Module (@d3)
 
-## VPN_UserInstaller
+## VPN_OTP_WEB
+* [ ] Final review and publish  (@liondapp)
 
-* [ ] Final review and publish  (@lion)
+## DNP_PROVISIONING (DNP_ADMINUI¿?)
+* [ ] Main Menu (@liondapp)
+* [ ] Install package module (@liondapp)
+* [ ] Integrate and test user admins module (@liondapp)
+* [ ] Status module (@liondapp)
 
-## AdminUI
+## DNP_ETHCHAIN
+* [X] Review
 
-* [ ] Main Menu (@lion)
-* [ ] Install package module (@lion)
-* [ ] Integrate and test user admins (@lion)
-* [ ] Status (@lion)
+## DNP_IPFS
+* [ ] Finetune params (@eduadiez)
 
-## EthChain
+## DNP_BIND
+* [ ] Securice nsupdate (@eduadiez / @d3)
+* [ ] Change google DNS for Mircrosoft/secureDNS (@eduadiez / @d3)
 
-## IPFS
+## DNP_ETHFORWARD
+* [ ] Clean and commenting (@eduadiez)
 
-* [ ] Finetune params (@edu)
+## DN_NPM_INSTALLER
+* [ ] Documentation in all API (@eduadiez)
+* [ ] Dependency resolution (@eduadiez)
+* [ ] Migrate to docker compose (@eduadiez)
+* [ ] Implement all the functionality. (@eduadiez)
+* [ ] Allow docker options in the manifest (@eduadiez)
 
-## Bind
-
-* [ ] Securice nsupdate (@edu / @d3)
-* [ ] Change google DNS for Mircrosoft/secureDNS (@edu / @d3)
-
-## Forwarder
-
-* [ ] Clean and commenting (@edu)
-
-## DNP_Installer
-
-* [ ] Documentation in all API (@edu)
-* [ ] Dependency resolution (@edu)
-* [ ] Migrate to docker compose (@edu)
-* [ ] Implement all the functionality. (@edu)
-* [ ] Allow docker options in the manifest (@edu)
-
-## Crossbar
-
+## DNP_WAMP 
 * [ ] Finetune   (@d3 / @lion)
 * [ ] Log events (@d3 / @lion)
 * [ ] Documentation template for API's (@d3 / @cleo)
 
-## ISO creator
-
+## DN_ISO_Generator
 * [ ] Test (@alex)
 * [ ] Documentation (@alex / @cleo)
 
-## Installer
-
+## DNP_INSTALLER
 * [ ] Test (@alex)
 * [ ] Documentation (@alex / @cleo)
+
 
 FUTURE THINGS
 ===
-
+* [ ] Use a light client until DNP_ETHCHAIN is syncronized
 * [ ] Bind API for packets to be able to add other domains
 * [ ] SDK. Doc and tools
