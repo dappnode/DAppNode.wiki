@@ -1,6 +1,6 @@
 # TODO DAPPNODE FOR MVP (alpha release)
 ## Generic
-* [ ] How to contribute documentation. (@c1e0)
+* [ ] How to contribute documentation (CONTRIBUTING.md). (@c1e0)
 * [ ] Review PR#2 `Create CODE_OF_CONDUCT.md #2` add it to all the repos(@c1e0)
 * [ ] Develop the first applications 
     * [ ] Swarm City
