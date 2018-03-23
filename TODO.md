@@ -52,6 +52,7 @@
 ## DNP_WAMP 
 * [ ] Finetune   (@lion)
 * [ ] Log events (@lion)
+* [ ] Securize
 * [ ] Documentation template for API's (@cleo)
 
 ## DN_ISO_Generator
