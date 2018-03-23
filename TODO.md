@@ -13,9 +13,9 @@
 * [ ] Branding (@nuria)
 
 ## DNP_VPN
+* [ ] Static IP per User
 * [ ] insertUser and deleteUser Script (@mex20)
 * [ ] Migrate script `run.sh` to nodeJS (@mex20)
-* [ ] Static IP
 * [ ] Crossbar API in the backend 
 * [ ] Documentation in all API 
 * [ ] PAM Module 
