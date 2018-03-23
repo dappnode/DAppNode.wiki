@@ -15,6 +15,7 @@
 ## DNP_VPN
 * [ ] insertUser and deleteUser Script (@mex20)
 * [ ] Migrate script `run.sh` to nodeJS (@mex20)
+* [ ] Static IP
 * [ ] Crossbar API in the backend 
 * [ ] Documentation in all API 
 * [ ] PAM Module 
