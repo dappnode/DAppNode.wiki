@@ -61,7 +61,7 @@
 * [ ] Documentation (@alex / @cleo)
 * [ ] Docker-based
 
-## DNP_INSTALLER
+## DNP_NPM_INSTALLER
 * [ ] Test (@alex)
 * [ ] Documentation (@alex / @cleo)
 
