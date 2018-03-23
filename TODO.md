@@ -27,6 +27,7 @@
 * [ ] Install package module (@liondapp)
 * [ ] Integrate and test user admins module (@liondapp)
 * [ ] Status module (@liondapp)
+* [ ] Renamed to DNP_ADMINUI (@edu)
 
 ## DNP_ETHCHAIN
 * [X] Review
