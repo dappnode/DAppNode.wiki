@@ -15,9 +15,9 @@
 ## DNP_VPN
 * [ ] insertUser and deleteUser Script (@mex20)
 * [ ] Migrate script `run.sh` to nodeJS (@mex20)
-* [ ] Crossbar API in the backend (@d3)
-* [ ] Documentation in all API (@d3)
-* [ ] PAM Module (@d3)
+* [ ] Crossbar API in the backend 
+* [ ] Documentation in all API 
+* [ ] PAM Module 
 
 ## VPN_OTP_WEB
 * [ ] Final review and publish  (@liondapp)
@@ -35,8 +35,8 @@
 * [ ] Finetune params (@eduadiez)
 
 ## DNP_BIND
-* [ ] Securice nsupdate (@eduadiez / @d3)
-* [ ] Change google DNS for Mircrosoft/secureDNS (@eduadiez / @d3)
+* [ ] Securice nsupdate (@eduadiez)
+* [ ] Change google DNS for Mircrosoft/secureDNS (@eduadiez)
 
 ## DNP_ETHFORWARD
 * [ ] Clean and commenting (@eduadiez)
@@ -49,13 +49,14 @@
 * [ ] Allow docker options in the manifest (@eduadiez)
 
 ## DNP_WAMP 
-* [ ] Finetune   (@d3 / @lion)
-* [ ] Log events (@d3 / @lion)
-* [ ] Documentation template for API's (@d3 / @cleo)
+* [ ] Finetune   (@lion)
+* [ ] Log events (@lion)
+* [ ] Documentation template for API's (@cleo)
 
 ## DN_ISO_Generator
 * [ ] Test (@alex)
 * [ ] Documentation (@alex / @cleo)
+* [ ] Docker-based
 
 ## DNP_INSTALLER
 * [ ] Test (@alex)
