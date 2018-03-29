@@ -26,9 +26,11 @@
 ## DNP_PROVISIONING (DNP_ADMINUI?)
 * [ ] Main Menu (@liondapp)
 * [ ] Install package module (@liondapp)
+* [ ] package manager module (@liondapp)
 * [ ] Integrate and test user admins module (@liondapp)
 * [ ] Status module (@liondapp)
-* [ ] Renamed to DNP_ADMINUI (@edu)
+* [ ] Renamed to DNP_ADMINUI (@edu) or Decentralized web? :-)
+
 
 ## DNP_ETHCHAIN
 * [X] Review
