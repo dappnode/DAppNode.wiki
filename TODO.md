@@ -8,6 +8,7 @@
     * [ ] Consortium
     * [ ] Aragon
     * [ ] Ropsten/kovan/Rinkeby
+    * [ ] MyCrypto
     * [ ] Bridge
 * [ ] Videos for installation (@c1e0)
 * [ ] Branding (@nuria)
