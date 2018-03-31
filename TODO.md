@@ -9,6 +9,8 @@
     * [ ] Aragon
     * [ ] Ropsten/kovan/Rinkeby
     * [ ] MyCrypto
+    * [ ] Bitcoin
+    * [ ] Monero
     * [ ] Bridge
 * [ ] Videos for installation (@c1e0)
 * [ ] Branding (@nuria)
