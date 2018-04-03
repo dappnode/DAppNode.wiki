@@ -1,7 +1,7 @@
 # TODO DAPPNODE FOR MVP (alpha release)
 ## Generic
-* [ ] How to contribute documentation (CONTRIBUTING.md). (@c1e0)
-* [ ] Review PR#2 `Create CODE_OF_CONDUCT.md #2` add it to all the repos(@c1e0)
+* [ ] How to contribute documentation (CONTRIBUTING.md).
+* [ ] Review PR#2 `Create CODE_OF_CONDUCT.md #2` add it to all the repos
 * [ ] Develop the first applications 
     * [ ] Swarm City
     * [ ] Giveth
@@ -12,41 +12,40 @@
     * [ ] Bitcoin
     * [ ] Monero
     * [ ] Bridge
-* [ ] Videos for installation (@c1e0)
+* [ ] Videos for installation
 * [ ] Branding (@nuria)
 
 ## DNP_VPN
 * [ ] Static IP per User
-* [ ] insertUser and deleteUser Script (@mex20)
-* [ ] Migrate script `run.sh` to nodeJS (@mex20)
+* [ ] insertUser and deleteUser Script
+* [ ] Migrate script `run.sh` to Dockerfile and NodeJS
 * [ ] Crossbar API in the backend 
 * [ ] Documentation in all API 
 * [ ] PAM Module 
 
 ## VPN_OTP_WEB
-* [ ] Final review and publish  (@liondapp)
+* [ ] Final review and publish
 
 ## DNP_PROVISIONING (DNP_ADMINUI?)
-* [ ] Main Menu (@liondapp)
-* [ ] Install package module (@liondapp)
-* [ ] package manager module (@liondapp)
-* [ ] Integrate and test user admins module (@liondapp)
-* [ ] Status module (@liondapp)
-* [ ] Renamed to DNP_ADMINUI (@edu) or Decentralized web? :-)
-
+* [ ] Main Menu
+* [ ] Install package module
+* [ ] package manager module
+* [ ] Integrate and test user admins module
+* [ ] Status module
+* [ ] Renamed to DNP_ADMINUI or Decentralized web? :-)
 
 ## DNP_ETHCHAIN
 * [X] Review
 
 ## DNP_IPFS
-* [ ] Finetune params (@eduadiez)
+* [ ] Finetune params
 
 ## DNP_BIND
-* [ ] Securice nsupdate (@eduadiez)
-* [ ] Change google DNS for Mircrosoft/secureDNS (@eduadiez)
+* [ ] Securice nsupdate
+* [ ] Change google DNS for Mircrosoft/secureDNS
 
 ## DNP_ETHFORWARD
-* [ ] Clean and commenting (@eduadiez)
+* [ ] Clean and commenting
 
 ## DN_NPM_INSTALLER
 * [ ] Documentation in all API (@eduadiez)
@@ -56,19 +55,19 @@
 * [ ] Allow docker options in the manifest (@eduadiez)
 
 ## DNP_WAMP 
-* [ ] Finetune   (@lion)
-* [ ] Log events (@lion)
+* [ ] Finetune
+* [ ] Log events
 * [ ] Securize
-* [ ] Documentation template for API's (@cleo)
+* [ ] Documentation template for API's
 
 ## DN_ISO_Generator
-* [ ] Test (@alex)
-* [ ] Documentation (@alex / @cleo)
+* [ ] Test
+* [ ] Documentation
 * [ ] Docker-based
 
 ## DNP_NPM_INSTALLER
-* [ ] Test (@alex)
-* [ ] Documentation (@alex / @cleo)
+* [ ] Test
+* [ ] Documentation
 
 
 FUTURE THINGS
