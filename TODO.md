@@ -7,8 +7,10 @@
     * [ ] Giveth
     * [ ] Consortium
     * [ ] Aragon
-    * [ ] Ropsten/kovan/Rinkeby
-    * [ ] MyCrypto
+    * [ ] Ropsten
+    * [ ] Kovan
+    * [x] Rinkeby
+    * [x] MyCrypto
     * [ ] Bitcoin
     * [ ] Monero
     * [ ] Bridge
