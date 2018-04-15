@@ -23,7 +23,7 @@
 * [ ] Migrate script `run.sh` to Dockerfile and NodeJS
 * [ ] Crossbar API in the backend 
 * [ ] Documentation in all API 
-* [ ] PAM Module 
+* [ ] [PAM Module](https://github.com/dappnode/DAppNode/wiki/PAM-Module-Concept) 
 
 ## VPN_OTP_WEB
 * [ ] Final review and publish
