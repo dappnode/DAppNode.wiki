@@ -1,5 +1,3 @@
-# PAM Module Concept
-
 ## Frontend
 
 We have the following one time password page: https://dappnode.github.io/DNP_VPN/DAppNode_otp.html
