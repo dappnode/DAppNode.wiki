@@ -18,10 +18,11 @@
 * [ ] Branding (@nuria)
 
 ## DNP_VPN
-* [ ] Static IP per User
-* [ ] insertUser and deleteUser Script
-* [ ] Migrate script `run.sh` to Dockerfile and NodeJS
-* [ ] Crossbar API in the backend 
+* [X] Static IP per User
+* [X] insertUser and deleteUser Script
+* [X] Migrate script `run.sh` to Dockerfile and NodeJS
+* [X] Crossbar API in the backend
+* [ ] Securize by IP
 * [ ] Documentation in all API 
 * [ ] [PAM Module](https://github.com/dappnode/DAppNode/wiki/PAM-Module-Concept) 
 
