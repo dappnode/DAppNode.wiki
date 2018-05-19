@@ -46,16 +46,6 @@ $ sudo npm i -g @dappnode/dappnode
 $ dappnode init
 ```
 
-<screenshot here>
-
-Once you have DAppNode installed, it's time to set up your provisioning user. 
-
-**Provisioning user:** Enter a username for your provisioning user. 
-  
-**Provisioning password:** Enter a password for your provisioning user. 
-  
-**Continue on installation?** Use your arrow keys to select 'yes.'  
-
 ### 6.) Start the node:
 
 `$ dappnode start`
