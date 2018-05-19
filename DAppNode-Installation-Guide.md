@@ -14,7 +14,7 @@ For this example we'll be installing DAppNode on a [Digital Ocean](https://www.d
 ### 2.) Install Docker CE for Ubuntu by [following their official documentation](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 ```
 $ sudo apt-get update
-$ sudo apt-get install \
+$ sudo apt-get -y install \
     apt-transport-https \
     ca-certificates \
     curl \
@@ -26,7 +26,7 @@ $ sudo add-apt-repository \
    $(lsb_release -cs) \
    stable"
 $ sudo apt-get update
-$ sudo apt-get install docker-ce
+$ sudo apt-get -y install docker-ce
 ```
 ### 3.) Install Docker Compose for Linux by [following their official documentation](https://docs.docker.com/compose/install/).
 ```
