@@ -5,7 +5,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 -- TODO --
 
-# How to install DAppNode on a Virtual Machine (VPS):
+# How to install DAppNode on a Virtual Private Server (VPS):
 
 For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other VPS provider like AWS, Azure, etc.
 
