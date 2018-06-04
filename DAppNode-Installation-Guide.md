@@ -17,7 +17,7 @@ If the installation succeeded, your system will reboot and it will finish with t
 
 5. Connect to your DAppNode's VPN. To do so, use the credentials or navigate to the link shown in the screen. To verify, navigate to [http://ipv4.icanhazip.com/](http://ipv4.icanhazip.com/) and check that the ip shown matches with the one shown in the credentials.
 
-6. Navigate to [my.admin.dnp.dappnode.eth](my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the ethereum mainnet chain is synced (should take around 1 hour)
+6. Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the ethereum mainnet chain is synced (should take around 1 hour)
 
 
 
