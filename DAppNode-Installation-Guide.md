@@ -1,11 +1,28 @@
 # DAppNode is an infrastructure to run dapps
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
-# How to install DAppNode on your own hardware:
+## How to install DAppNode on your own hardware:
 
 1. Download the image from [EDU will give it to you]
 
-# How to install DAppNode on a Virtual Private Server (VPS):
+2. Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
+
+3. Insert the usb into your server and prepare to install an Ubuntu distribution. You will have to make sure that your server boots from the usb. I you succeed at booting up from your usb, you will be greeted with this screen: 
+![DAppNode welcome screen](https://preview.ibb.co/kWDaQ8/1.jpg)
+
+4. Follow the Ubuntu installation steps, various screens will guide you through the process. Example installation screen, in case of doubt or if you want a default installation, answer yes or continue. 
+![Example Ubuntu install option](https://preview.ibb.co/dC5N58/4.jpg)
+
+If the installation succeeded, your system will reboot and it will finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
+
+5. Connect to your DAppNode's VPN. To do so, use the credentials or navigate to the link shown in the screen. To verify, navigate to [http://ipv4.icanhazip.com/](http://ipv4.icanhazip.com/) and check that the ip shown matches with the one shown in the credentials.
+
+6. Navigate to [my.admin.dnp.dappnode.eth](my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the ethereum mainnet chain is synced (should take around 1 hour)
+
+
+
+
+## How to install DAppNode on a Virtual Private Server (VPS):
 
 For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other VPS provider like AWS, Azure, etc.
 
