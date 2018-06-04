@@ -13,7 +13,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 4. Follow the Ubuntu installation steps, various screens will guide you through the process. Example installation screen, in case of doubt or if you want a default installation, answer yes or continue. 
 ![Example Ubuntu install option](https://preview.ibb.co/dC5N58/4.jpg)
 
-If the installation succeeded, your system will reboot and it will finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
+If the installation succeeded, your system will reboot, you will have to log in with the user and password provided in the installation, and it should finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
 
 5. Connect to your DAppNode's VPN. To do so, use the credentials or navigate to the link shown in the screen. To verify, navigate to [http://ipv4.icanhazip.com/](http://ipv4.icanhazip.com/) and check that the ip shown matches with the one shown in the credentials.
 
