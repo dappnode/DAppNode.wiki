@@ -3,7 +3,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 # How to install DAppNode on your own hardware:
 
--- TODO --
+1. Download the image from [EDU will give it to you]
 
 # How to install DAppNode on a Virtual Private Server (VPS):
 
