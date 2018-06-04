@@ -3,7 +3,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 ## How to install DAppNode on your own hardware:
 
-1. Download the image from [EDU will give it to you]
+1. Download the image from [upcoming] or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
 
 2. Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
 
