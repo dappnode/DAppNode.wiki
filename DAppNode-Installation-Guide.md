@@ -22,15 +22,18 @@ If the installation succeeded, your system will reboot, you will have to log in 
 
 
 
-## How to install DAppNode on a Virtual Private Server (VPS):
+## How to install DAppNode on your Ubuntu Server 16.04:
 
-For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other VPS provider like AWS, Azure, etc.
+For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We recommend use 8gb+ and a SSD hard drive.
 
-### 1.) Create a 8gb+ Ubuntu 16.04.4 x64 droplet on Digital Ocean by [following their official documentation](https://www.digitalocean.com/community/tutorials/how-to-create-your-first-digitalocean-droplet).
-
-### 2.) Install DAppNode and its dependencies
+### 1.) Install DAppNode and its dependencies
+Install the prerequisites (docker and docker-compose):
 ```
-wget https://raw.githubusercontent.com/dappnode/DN_ISO_Generator/develop/dappnode_install.sh && sh dappnode_install.sh
+wget -O - https://raw.githubusercontent.com/dappnode/DN_ISO_Generator/master/build/dappnode/scripts/dappnode_install_pre.sh | bash
+```
+Install DAppNode
+```
+wget -O - https://raw.githubusercontent.com/dappnode/DN_ISO_Generator/master/build/dappnode/scripts/dappnode_install.sh | bash
 ```
 
 When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
