@@ -47,7 +47,13 @@ When the installation is done and succeeded, you will be given credentials to co
 Following this link you will get the instructions to configure your VPN on several platforms [How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
 ***
 
-
+### 2.) Now you can do things like for example:
+* Navigate to a decentralized web: 
+** Decentralized version of [Mycrypto](http://mycrypto.dappnode.eth)
+** [http://baylina.eth](http://baylina.eth)
+* Go to IPFS by entering [http://my.ipfs.repo.dappnode.eth:5001/webui](http://my.ipfs.repo.dappnode.eth:5001/webui) into your browser.
+* Go to Parity by entering [http://my.ethchain.repo.dappnode.eth:8180](http://my.ethchain.repo.dappnode.eth:8180) into your browser. 
+   Click on **Node Status** to view the status of your node. 
 # How to connect a device to your DAppNode:
 
 ### 1.) Connect to your server using the credentials that you were given by the installation process or your dappnode admin.
@@ -60,11 +66,6 @@ Following this link you will get the instructions to configure your VPN on sever
 
 ### 5.) Select VPN and click Connect. 
 
-### 6.) Now you can do things from your VPN. For example:
-* Navigate to a decentralized web: [http://baylina.eth](http://baylina.eth)
-* Go to IPFS by entering [http://my.ipfs.repo.dappnode.eth:5001/webui](http://my.ipfs.repo.dappnode.eth:5001/webui) into your browser.
-* Go to Parity by entering [http://my.ethchain.repo.dappnode.eth:8180](http://my.ethchain.repo.dappnode.eth:8180) into your browser. 
-   Click on **Node Status** to view the status of your node. 
 
 ### 7.) Let us know how it went!
 Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. Please message us with questions, suggestions, or just to confirm you got your DAppNode set up: 
