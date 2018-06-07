@@ -1,5 +1,10 @@
-# Welcome to the DappNode Wiki
+[![](https://github.com/dappnode/DAppNode/raw/master/doc/DAppNodeLogoWide.png)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide)
 
+<p align="center">
+  <a href="https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide">
+    <img width="300" height="87" src="https://github.com/dappnode/DAppNode/raw/master/doc/DappnodeInstall.png">
+  </a>
+</p>
 
-* [Start Here!](https://github.com/dappnode/Dappnode/wiki/DappNode-Installation-Guide)
-
+<br/>
+<br/>
