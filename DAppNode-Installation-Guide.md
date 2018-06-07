@@ -22,9 +22,11 @@ Follow the Ubuntu installation steps, various screens will guide you through the
 
 If the installation succeeded, your system will reboot, you will have to log in with the user and password provided in the installation, and it should finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
 
-5. Connect to your DAppNode's VPN. To do so, use the credentials or navigate to the link shown in the screen. To verify, navigate to [http://ipv4.icanhazip.com/](http://ipv4.icanhazip.com/) and check that the ip shown matches with the one shown in the credentials.
+### 1.5. Connect to your DAppNode's VPN. 
+To connect use the credentials or navigate to the link shown in the screen. To verify that you are connected, navigate to [http://ipv4.icanhazip.com/](http://ipv4.icanhazip.com/) and check that the ip shown matches with the one shown in the credentials.
 
-6. Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the ethereum mainnet chain is synced (should take around 1 hour)
+### 1.6. Enter DAppNode!
+Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2 hours)
 
 # 2. How to install DAppNode on your Ubuntu Server 16.04:
 
