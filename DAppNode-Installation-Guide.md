@@ -5,6 +5,8 @@
 
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
+***
+
 # 1. How to install DAppNode from an ISO:
 
 ### 1.1. Download the image 
@@ -38,6 +40,8 @@ To connect use the credentials or navigate to the link shown in the screen. Foll
 ### 1.5. Enter your DAppNode!
 Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2~3 hours to get and snapshot)
 
+***
+
 # 2. How to install DAppNode on your Ubuntu Server 16.04:
 
 For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We strongly recommend use 8GB+ and a 160Gb+ SSD hard drive.
@@ -55,7 +59,6 @@ wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.0/dappnode
 When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
 
 Following this link you will get the instructions to configure your VPN on several platforms [How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
-***
 
 ### 2.2. Enter your DAppNode!
 Navigate to my.admin.dnp.dappnode.eth to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2~3 hours to get and snapshot)
@@ -68,6 +71,7 @@ Navigate to my.admin.dnp.dappnode.eth to access DAppNode's administrative page. 
 * Go to Parity by entering [http://my.ethchain.repo.dappnode.eth:8180](http://my.ethchain.repo.dappnode.eth:8180) into your browser. 
    Click on **Node Status** to view the status of your node. 
 
+***
 
 Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. Please message us with questions, suggestions, or just to confirm you got your DAppNode set up: 
 * Message us in our [Riot channel](https://riot.im/app/#/room/#dappnode:matrix.org)
