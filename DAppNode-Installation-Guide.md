@@ -1,16 +1,23 @@
 # DAppNode is an infrastructure to run dapps
+
+1. [How to install DAppNode from an ISO (clean installation)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide/#1-how-to-install-dappnode-from-an-iso-clean-installation)
+2. [How to install DAppNode on your Ubuntu Server 16.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide/#2-how-to-install-dappnode-on-your-ubuntu-server-1604)
+
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
-## How to install DAppNode on your own hardware:
+# 1. How to install DAppNode from an ISO (clean installation):
 
-1. Download the image from [upcoming] or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
+### 1.1 Download the image 
+Download the image from [upcoming] or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
 
-2. Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
+### 1.2 Burn the ISO in a USB
+Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
 
-3. Insert the usb into your server and prepare to install an Ubuntu distribution. You will have to make sure that your server boots from the usb. I you succeed at booting up from your usb, you will be greeted with this screen: 
+### 1.3. Install an Ubuntu distribution
+Insert the usb into your server and prepare to install an Ubuntu distribution. You will have to make sure that your server boots from the usb. I you succeed at booting up from your usb, you will be greeted with this screen: 
 ![DAppNode welcome screen](https://preview.ibb.co/kWDaQ8/1.jpg)
 
-4. Follow the Ubuntu installation steps, various screens will guide you through the process. Example installation screen, in case of doubt or if you want a default installation, answer yes or continue. 
+1.4. Follow the Ubuntu installation steps, various screens will guide you through the process. Example installation screen, in case of doubt or if you want a default installation, answer yes or continue. 
 ![Example Ubuntu install option](https://preview.ibb.co/dC5N58/4.jpg)
 
 If the installation succeeded, your system will reboot, you will have to log in with the user and password provided in the installation, and it should finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
@@ -19,10 +26,7 @@ If the installation succeeded, your system will reboot, you will have to log in 
 
 6. Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the ethereum mainnet chain is synced (should take around 1 hour)
 
-
-
-
-## How to install DAppNode on your Ubuntu Server 16.04:
+# 2. How to install DAppNode on your Ubuntu Server 16.04:
 
 For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We recommend use 8gb+ and a SSD hard drive.
 
