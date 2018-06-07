@@ -8,7 +8,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 # 1. How to install DAppNode from an ISO (clean installation):
 
 ### 1.1 Download the image 
-Download the image from [upcoming] or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
+Download the image from [DAppNode-ubuntu-16.04.3-server-amd64.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.0/DAppNode-ubuntu-16.04.3-server-amd64.iso) or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
 
 ### 1.2 Burn the ISO in a USB
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
@@ -23,14 +23,14 @@ Follow the Ubuntu installation steps, various screens will guide you through the
 If the installation succeeded, your system will reboot, you will have to log in with the user and password provided in the installation, and it should finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
 
 ### 1.5. Connect to your DAppNode's VPN. 
-To connect use the credentials or navigate to the link shown in the screen. To verify that you are connected, navigate to [http://ipv4.icanhazip.com/](http://ipv4.icanhazip.com/) and check that the ip shown matches with the one shown in the credentials.
+To connect use the credentials or navigate to the link shown in the screen. Following this link you will get the instructions to configure your VPN on several platforms [How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
 
 ### 1.6. Enter your DAppNode!
-Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2 hours)
+Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2~3 hours to get and snapshot)
 
 # 2. How to install DAppNode on your Ubuntu Server 16.04:
 
-For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We recommend use 8gb+ and a SSD hard drive.
+For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We strongly recommend use 8GB+ and a 160Gb+ SSD hard drive.
 
 ### 1.) Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose):
