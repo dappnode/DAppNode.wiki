@@ -5,7 +5,7 @@
 
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
-# 1. How to install DAppNode from an ISO (clean installation):
+# 1. How to install DAppNode from an ISO:
 
 ### 1.1 Download the image 
 Download the image from [DAppNode-ubuntu-16.04.3-server-amd64.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.0/DAppNode-ubuntu-16.04.3-server-amd64.iso) or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
