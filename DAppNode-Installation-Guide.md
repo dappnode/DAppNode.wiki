@@ -7,10 +7,10 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 # 1. How to install DAppNode from an ISO:
 
-### 1.1 Download the image 
+### 1.1. Download the image 
 Download the image from [DAppNode-ubuntu-16.04.3-server-amd64.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.0/DAppNode-ubuntu-16.04.3-server-amd64.iso) or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
 
-### 1.2 Burn the ISO in a USB
+### 1.2. Burn the ISO in a USB
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
 
 ### 1.3. Install an Ubuntu distribution
@@ -42,7 +42,7 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 
 For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We strongly recommend use 8GB+ and a 160Gb+ SSD hard drive.
 
-### 1.) Install DAppNode and its dependencies
+### 2.1. Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose):
 ```
 wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.0/dappnode_install_pre.sh | sudo bash
@@ -57,27 +57,15 @@ When the installation is done and succeeded, you will be given credentials to co
 Following this link you will get the instructions to configure your VPN on several platforms [How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
 ***
 
-### 2.) Now you can do things like for example:
+### 2.2. Now you can do things like for example:
 * Navigate to a decentralized web: 
 ** Decentralized version of [Mycrypto](http://mycrypto.dappnode.eth)
 ** [http://baylina.eth](http://baylina.eth)
 * Go to IPFS by entering [http://my.ipfs.repo.dappnode.eth:5001/webui](http://my.ipfs.repo.dappnode.eth:5001/webui) into your browser.
 * Go to Parity by entering [http://my.ethchain.repo.dappnode.eth:8180](http://my.ethchain.repo.dappnode.eth:8180) into your browser. 
    Click on **Node Status** to view the status of your node. 
-# How to connect a device to your DAppNode:
-
-### 1.) Connect to your server using the credentials that you were given by the installation process or your dappnode admin.
-
-### 2.) Download the VPN config file. Currently it is only available for Mac and iOS devices. 
-
-### 3.) Install the VPN. 
-
-### 4.) Go to Network from System Preferences.
-
-### 5.) Select VPN and click Connect. 
 
 
-### 7.) Let us know how it went!
 Even if it's just a message to confirm that everything is running successfully, we need your feedback to provide the best decentralized server network infrastructure possible. Please message us with questions, suggestions, or just to confirm you got your DAppNode set up: 
 * Message us in our [Riot channel](https://riot.im/app/#/room/#dappnode:matrix.org)
 * Make a tweet mentioning [@dappnode](https://twitter.com/dappnode) !
