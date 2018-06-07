@@ -15,15 +15,25 @@ Burn the ISO in a USB stick, please follow the official Ubuntu instructions for 
 
 ### 1.3. Install an Ubuntu distribution
 Insert the USB into your server and prepare to install an Ubuntu distribution. You will have to make sure that your server boots from the usb. I you succeed at booting up from your usb, you will be greeted with this screen or a similar one: 
-![DAppNode welcome screen](https://preview.ibb.co/kWDaQ8/1.jpg)
 
-Follow the Ubuntu installation steps, various screens will guide you through the process. Example installation screen, in case of doubt or if you want a default installation, answer yes or continue. 
-![Example Ubuntu install option](https://preview.ibb.co/dC5N58/4.jpg)
+<p align="center">
+  <img width="640" height="475" src="https://github.com/dappnode/DAppNode/raw/master/doc/dappnode-installation-welcome-screen.png" alt="DAppNode installation welcome screen">
+</p>
 
-If the installation succeeded, your system will reboot, you will have to log in with the user and password provided in the installation, and it should finish with this screen ![DAppNode installation ending screen](https://preview.ibb.co/msxfso/5_2.jpg)
+Follow the Ubuntu installation steps, various screens will guide you through the process. You can follow this standard options for a default installation:
+
+[Suggested options for Ubuntu server installation](https://github.com/dappnode/DAppNode/wiki/Suggested-options-for-Ubuntu-server-installation)
+
+If the installation succeeded, your system will reboot, you will have to log in with the user and password provided in the installation, and it should finish with this screen 
+
+<p align="center">
+  <img width="640" height="294" src="https://github.com/dappnode/DAppNode/raw/master/doc/dappnode-installation-ending-screen.png" alt="DAppNode installation ending screen">
+</p>
 
 ### 1.4. Connect to your DAppNode's VPN. 
-To connect use the credentials or navigate to the link shown in the screen. Following this link you will get the instructions to configure your VPN on several platforms [How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
+To connect use the credentials or navigate to the link shown in the screen. Following this link you will get the instructions to configure your VPN on several platforms 
+
+[How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
 
 ### 1.5. Enter your DAppNode!
 Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2~3 hours to get and snapshot)
