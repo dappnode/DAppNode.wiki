@@ -1,3 +1,5 @@
+*Note* by following this instructions you will erase your server's disk contents.
+
 1. **Select a language** - Language: [English]
 2. **Select your location** - Country, territory or area: [United States]
 3. **Configure the keyboard** - Detect keyboard layout? [Yes] 
@@ -20,3 +22,5 @@ Follow the instructions to detect your keyboard
 Use the arrows to navigate to the option, and the spacebar to select it.
 19. **Install the GRUB boot loader on a hard disk** - Install the GRUB boot loader to the master boot record? [Yes]
 20. **Finish the installation** - Installation complete [continue]
+
+Resume DAppNode's installation [DAppNode Installation Guide #14 Connect to your dappnode vpn](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#14-connect-to-your-dappnodes-vpn)
