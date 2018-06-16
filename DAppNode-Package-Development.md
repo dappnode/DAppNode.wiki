@@ -2,7 +2,7 @@
 
 1. Upload the avatar to IPFS
 
-A square aspect ratio is recommended, with transparent background and at least 500px of width.
+A square aspect ratio is recommended, with transparent background and around 500px of width.
 ```
 /ipfs/QmTC6dQATsoy2X9We5x7bVEZnUnYs3XLnbfeF62QkeUXTw
 ```
