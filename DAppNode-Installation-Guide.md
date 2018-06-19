@@ -61,12 +61,16 @@ When the installation is done and succeeded, you will be given credentials to co
 Following this link you will get the instructions to configure your VPN on several platforms [How To Connect Your Device To DAppNode](https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiJTRVJWRVJfSVAiLCJuYW1lIjoiU0VSVkVSX05BTUUiLCJ1c2VyIjoiVlBOX1VTRVIiLCJwYXNzIjoiVlBOX1BBU1NXT1JEIiwicHNrIjoiU0VSVkVSX1BTSyJ9)
 
 ### 2.2. Enter your DAppNode!
-Navigate to my.admin.dnp.dappnode.eth to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2~3 hours to get and snapshot)
+Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to access DAppNode's administrative page. Bare in mind that DAppNode's functionality will be limited until the Ethereum mainnet chain is synced (should take around 2~3 hours to get and snapshot)
+
 
 ### 2.3. Now you can do things like for example:
+
 * Navigate to a decentralized web: 
-** Decentralized version of [Mycrypto](http://mycrypto.dappnode.eth)
-** [http://baylina.eth](http://baylina.eth)
+    * Decentralized version of [Mycrypto](http://mycrypto.dappnode.eth)
+    * Decentralized version of [ENS Manager](http://ens.dappnode.eth)
+    * Decentralized version of [Wallet Gnosis](http://gmultisig.dappnode.eth)
+
 * Go to IPFS by entering [http://my.ipfs.repo.dappnode.eth:5001/webui](http://my.ipfs.repo.dappnode.eth:5001/webui) into your browser.
 * Go to Parity by entering [http://my.ethchain.repo.dappnode.eth:8180](http://my.ethchain.repo.dappnode.eth:8180) into your browser. 
    Click on **Node Status** to view the status of your node. 
