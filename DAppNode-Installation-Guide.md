@@ -10,7 +10,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 # 1. How to install DAppNode from an ISO:
 
 ### 1.1. Download the image 
-Download the image from [DAppNode-ubuntu-16.04.3-server-amd64.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.0/DAppNode-ubuntu-16.04.3-server-amd64.iso) or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
+Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.1/DAppNode-ubuntu-16.04.3-server-amd64.iso) or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
 
 ### 1.2. Burn the ISO in a USB
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
