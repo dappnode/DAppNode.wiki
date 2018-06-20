@@ -1,7 +1,7 @@
 # DAppNode is an infrastructure to run dapps
 
 1. [How to install DAppNode from an ISO (clean installation)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#1-how-to-install-dappnode-from-an-iso-clean-installation)
-2. [How to install DAppNode on your Ubuntu Server 16.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#2-how-to-install-dappnode-on-your-ubuntu-server-1604)
+2. [How to install DAppNode on your Ubuntu Server 18.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#2-how-to-install-dappnode-on-your-ubuntu-server-1804)
 
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
@@ -10,7 +10,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 # 1. How to install DAppNode from an ISO:
 
 ### 1.1. Download the image 
-Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.1/DAppNode-ubuntu-16.04.3-server-amd64.iso) or build it [from source](https://github.com/dappnode/DN_ISO_Generator) 
+Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.1/DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
 
 ### 1.2. Burn the ISO in a USB (~8 min) 
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
@@ -43,9 +43,9 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 
 ***
 
-# 2. How to install DAppNode on your Ubuntu Server 16.04:
+# 2. How to install DAppNode on your Ubuntu Server 18.04:
 
-For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 16.04. We strongly recommend use 8GB+ and a 160Gb+ SSD hard drive.
+For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 18.04. We strongly recommend use 8GB+ and a 160Gb+ SSD hard drive.
 
 ### 2.1. Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose):
