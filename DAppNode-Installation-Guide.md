@@ -72,8 +72,8 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
     * Decentralized version of [ENS Manager](http://ens.dappnode.eth)
     * Decentralized version of [Wallet Gnosis](http://gmultisig.dappnode.eth)
 
-* Go to IPFS by entering [http://my.ipfs.dnp.dappnode.eth:5001/webui](http://my.ipfs.repo.dappnode.eth:5001/webui) into your browser.
-* Go to Parity by entering [http://my.ethchain.dnp.dappnode.eth:8180](http://my.ethchain.repo.dappnode.eth:8180) into your browser. 
+* Go to IPFS by entering [http://my.ipfs.dnp.dappnode.eth:5001/webui](http://my.ipfs.dnp.dappnode.eth:5001/webui) into your browser.
+* Go to Parity by entering [http://my.ethchain.dnp.dappnode.eth:8180](http://my.ethchain.dnp.dappnode.eth:8180) into your browser. 
    Click on **Node Status** to view the status of your node. 
 
 ***
