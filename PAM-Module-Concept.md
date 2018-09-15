@@ -1,6 +1,6 @@
 ## Frontend
 
-We have the following one time password page: https://dappnode.github.io/DNP_VPN/DAppNode_otp.html
+We have the following one time password page: https://dappnode.github.io/DAppNode_OTP/
 
 The parameters will be passed onto the url encoded using [base64url](https://en.wikipedia.org/wiki/Base64#RFC_4648)
 
@@ -12,7 +12,9 @@ eyJzZXJ2ZXIiOiIxMjcuMC4wLjEiLCJuYW1lIjoiZGFwcG5vZGUtZ2l2ZXRoIiwidXNlciI6InZwbl91
 {"server":"127.0.0.1","name":"dappnode-giveth","user":"vpn_user","pass":"MC4xO2VkdTtwYXNz","psk":"TI3LjAuMC4x"}
 ```
 
-https://dappnode.github.io/DNP_VPN/DAppNode_otp.html#otp=eyJzZXJ2ZXIiOiIxMjcuMC4wLjEiLCJuYW1lIjoiZGFwcG5vZGUtZ2l2ZXRoIiwidXNlciI6InZwbl91c2VyIiwicGFzcyI6Ik1DNHhPMlZrZFR0d1lYTnoiLCJwc2siOiJUSTNMakF1TUM0eCJ9
+https://dappnode.github.io/DAppNode_OTP/#otp=eyJzZXJ2ZXIiOiIxMjcuMC4wLjEiLCJuYW1lIjoiZGFwcG5vZGUtZ2l2ZXRoIiwidXNlciI6InZwbl91c2VyIiwicGFzcyI6Ik1DNHhPMlZrZFR0d1lYTnoiLCJwc2siOiJUSTNMakF1TUM0eCJ9
+
+Since the parameters go after # these will never be sent to the github servers so they are resolved internally in the browser.
 
 This website is intended to generate a random password based on the password provide by the url. For this purpose, the password sent in the url will be used as a prefix and a random number will be added after it. The web page should also generate a new and unique password each time it is accessed or refreshed.
 
