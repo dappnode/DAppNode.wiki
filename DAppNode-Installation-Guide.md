@@ -2,6 +2,7 @@
 
 1. [How to install DAppNode from an ISO (clean installation)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#1-how-to-install-dappnode-from-an-iso-clean-installation)
 2. [How to install DAppNode on your Ubuntu Server 18.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#2-how-to-install-dappnode-on-your-ubuntu-server-1804)
+3. [How to install restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#3-how-to-install-restore-an-installed-dappnode-to-the-latest-version)
 
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
@@ -75,6 +76,20 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 * Go to IPFS by entering [http://my.ipfs.dnp.dappnode.eth:5001/webui](http://my.ipfs.dnp.dappnode.eth:5001/webui) into your browser.
 * Go to Parity by entering [http://my.ethchain.dnp.dappnode.eth:8180](http://my.ethchain.dnp.dappnode.eth:8180) into your browser. 
    Click on **Node Status** to view the status of your node. 
+
+***
+
+# 3. How to install restore an installed DAppNode to the latest version:
+
+First update the `.dappnode_profile` which controls the versions that need to be installed.
+```
+wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubusercontent.com/dappnode/DAppNode_Installer/master/build/scripts/.dappnode_profile"
+```
+
+Then, run the DAppNode installer:
+```
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.1/dappnode_install.sh | sudo bash
+```
 
 ***
 
