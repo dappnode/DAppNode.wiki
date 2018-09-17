@@ -83,7 +83,7 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 
 First update the `.dappnode_profile` which controls the versions that need to be installed.
 ```
-wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubusercontent.com/dappnode/DAppNode_Installer/master/build/scripts/.dappnode_profile"
+sudo wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubusercontent.com/dappnode/DAppNode_Installer/master/build/scripts/.dappnode_profile"
 ```
 
 Then, run the DAppNode installer:
