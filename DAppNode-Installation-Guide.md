@@ -2,7 +2,7 @@
 
 1. [How to install DAppNode from an ISO (clean installation)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#1-how-to-install-dappnode-from-an-iso-clean-installation)
 2. [How to install DAppNode on your Ubuntu Server 18.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#2-how-to-install-dappnode-on-your-ubuntu-server-1804)
-3. [How to install restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#3-how-to-install-restore-an-installed-dappnode-to-the-latest-version)
+3. [How to restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#3-how-to-install-restore-an-installed-dappnode-to-the-latest-version)
 
 While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
