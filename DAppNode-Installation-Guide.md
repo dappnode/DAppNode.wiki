@@ -11,7 +11,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 # 1. How to install DAppNode from an ISO:
 
 ### 1.1. Download the image 
-Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.1/DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
+Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc2/DAppNode-ubuntu-18.04-server-amd64_v0.1.2-RC2.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
 
 ### 1.2. Burn the ISO in a USB (~8 min) 
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
@@ -51,11 +51,11 @@ For this example we'll be installing DAppNode on a [Digital Ocean](https://www.d
 ### 2.1. Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose):
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.1/dappnode_install_pre.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc2/dappnode_install_pre.sh | sudo bash
 ```
 Install DAppNode
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.1/dappnode_install.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc2/dappnode_install.sh | sudo bash
 ```
 
 When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
@@ -74,8 +74,6 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
     * Decentralized version of [Wallet Gnosis](http://gmultisig.dappnode.eth)
 
 * Go to IPFS by entering [http://my.ipfs.dnp.dappnode.eth:5001/webui](http://my.ipfs.dnp.dappnode.eth:5001/webui) into your browser.
-* Go to Parity by entering [http://my.ethchain.dnp.dappnode.eth:8180](http://my.ethchain.dnp.dappnode.eth:8180) into your browser. 
-   Click on **Node Status** to view the status of your node. 
 
 ***
 
@@ -88,7 +86,7 @@ sudo wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubuserc
 
 Then, run the DAppNode installer:
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.1/dappnode_install.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc2/dappnode_install.sh | sudo bash
 ```
 
 ***
