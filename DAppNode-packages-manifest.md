@@ -22,22 +22,63 @@ This document describes the DAppNode packages manifest and the different fields 
   * `size` Size in bytes of the tarball. With this field the DApp Manager has an expected size to validate with.
   * `ports` Exposed ports of the service(s). Check docker compose as a syntax reference.
   * `volumes` Data volumes to store local data in. Check docker compose as a reference.
-  * `external_vol`
 * `author` Name of the author. Also email, github or twitter user, etc.
 * `keywords` Tags or categories of the app.
 * `homepage`
-  * `homepage` 
+  * `homepage` URL of the homepage of the project.
 * `repository`
-  * `type`
-  * `url`
+  * `type` SCM type of the repository (git, ...)
+  * `url` URL of the repository.
 * `bugs`
-  * `url`
-* `license`
-* `dependencies`
+  * `url` URL to the issue reporting page.
+* `license` License type.
+* `dependencies` Array of dappnode packages and versions which this package depends on.
 
-## Complete example
+## Example
 
 ```
-
-
+{
+  "name": "otpweb.dnp.dappnode.eth",
+  "version": "0.0.3",
+  "description": "Example DApp for DAppNode",
+  "avatar": "QmYyT1ivVEVvu9V4cgSJVw3ivVTpq96h3Knkujs3qVzzoR",
+  "type": "service",
+  "image": {
+    "path": "example.dnp.dappnode.eth_0.0.3.tar.xz",
+    "hash": "QmaBqQA9bj6dYiMhGzAoVQeUwJ6G7szva1yPGYrPYXtjdS",
+    "size": 4873175,
+    "ports": [
+        "80:8000"
+     ],
+    "volumes": [
+        "config_volume:/home/example/.config"
+    ]
+    "environment": [
+      "SOME_VAR",
+      "DEFINED_VAR=1024"
+    ],
+    "name": "example.dnp.dappnode.eth",
+    "version": "0.0.3"
+  },
+  "author": "Nicolas van Saberhagen (nsaberhagen)",
+  "keywords": [
+    "IPFS",
+    "database",
+    "testing"
+  ],
+  "homepage": {
+    "homepage": "http://example.io/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/someorg/example.git"
+  },
+  "bugs": {
+    "url": "https://github.com/someorg/example/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "nginx-proxy.dnp.dappnode.eth": "0.0.3",
+    "letsencrypt-nginx.dnp.dappnode.eth": "0.0.4"
+  }
 ```
