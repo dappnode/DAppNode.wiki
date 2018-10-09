@@ -1,5 +1,3 @@
-(Work in Progress)
-
 # DNP Manifest v1
 
 This document describes the DAppNode packages manifest and the different fields stored in JSON format.
