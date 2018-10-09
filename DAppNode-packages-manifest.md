@@ -39,13 +39,13 @@ This document describes the DAppNode packages manifest and the different fields 
 
 ```
 {
-  "name": "otpweb.dnp.dappnode.eth",
+  "name": "example.public.dappnode.eth",
   "version": "0.0.3",
   "description": "Example DApp for DAppNode",
   "avatar": "QmYyT1ivVEVvu9V4cgSJVw3ivVTpq96h3Knkujs3qVzzoR",
   "type": "service",
   "image": {
-    "path": "example.dnp.dappnode.eth_0.0.3.tar.xz",
+    "path": "example.public.dappnode.eth_0.0.3.tar.xz",
     "hash": "QmaBqQA9bj6dYiMhGzAoVQeUwJ6G7szva1yPGYrPYXtjdS",
     "size": 4873175,
     "ports": [
@@ -58,8 +58,6 @@ This document describes the DAppNode packages manifest and the different fields 
       "SOME_VAR",
       "DEFINED_VAR=1024"
     ],
-    "name": "example.dnp.dappnode.eth",
-    "version": "0.0.3"
   },
   "author": "Nicolas van Saberhagen (nsaberhagen)",
   "keywords": [
