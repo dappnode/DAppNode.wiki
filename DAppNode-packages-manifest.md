@@ -21,6 +21,7 @@ This document describes the DAppNode packages manifest and the different fields 
   * `hash` IPFS hash which contains the docker image tarball.
   * `size` Size in bytes of the tarball. With this field the DApp Manager has an expected size to validate with.
   * `ports` Exposed ports of the service(s). Check docker compose as a syntax reference.
+  * `environment` Environment variables to be used in docker compose. They can have a default value or they can be referenced to be defined later in the Admin interface. 
   * `volumes` Data volumes to store local data in. Check docker compose as a reference.
 * `author` Name of the author. Also email, github or twitter user, etc.
 * `keywords` Tags or categories of the app.
