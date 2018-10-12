@@ -16,7 +16,7 @@ Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.1.iso](https://
 ### 1.2. Burn the ISO in a USB (~8 min) 
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
 
-Please note that these instructions are intended to generate the ISO image in a bootable USB from a Mac, Windows or Linux device , and then execute it in a server. **IF YOU EXECUTE THE BOOTABLE USB IN A MACHINE CONTAINING DATA IT WILL BE ERASED**. DAppnode is intended to run 24/7 so if you install it in a laptop or desktop machine and you turn it off it will lose the sync.  
+Please note that these instructions are intended to generate the ISO image in a bootable USB from a Mac, Windows or Linux device , and then install it in a server. **IF YOU EXECUTE THE BOOTABLE USB IN A MACHINE CONTAINING DATA IT WILL BE ERASED**. DAppnode is intended to run 24/7 so if you install it in a laptop or desktop machine and you turn it off it will lose the sync.  
 
 ### 1.3. Install an Ubuntu distribution (~15 min)
 
