@@ -53,11 +53,11 @@ For this example we'll be installing DAppNode on a [Digital Ocean](https://www.d
 ### 2.1. Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose):
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc3/dappnode_install_pre.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install_pre.sh | sudo bash
 ```
 Install DAppNode
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc3/dappnode_install.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install.sh | sudo bash
 ```
 
 When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
