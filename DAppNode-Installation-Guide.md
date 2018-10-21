@@ -88,7 +88,7 @@ sudo wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubuserc
 
 Then, run the DAppNode installer:
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2-rc2/dappnode_install.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install.sh | sudo bash
 ```
 
 ***
