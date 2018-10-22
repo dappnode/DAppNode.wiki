@@ -86,9 +86,9 @@ First update the `.dappnode_profile` which controls the versions that need to be
 sudo wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubusercontent.com/dappnode/DAppNode_Installer/master/build/scripts/.dappnode_profile"
 ```
 
-Then, run the DAppNode installer:
+Then, delete the current docker-compose files and run the DAppNode installer :
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install.sh | sudo bash
+sudo rm docker-compose-*.yml && wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install.sh | sudo bash
 ```
 
 ***
