@@ -8,4 +8,3 @@ Hard drive: 500GB SSD
 <p align="center">
   <img src="https://preview.ibb.co/h0RrF0/dappnode-Machine.png" alt="dappnode machine" width="400" />
 </p>
-
