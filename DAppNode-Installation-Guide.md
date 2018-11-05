@@ -88,7 +88,7 @@ sudo wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubuserc
 
 Then, delete the current docker-compose files and run the DAppNode installer :
 ```
-sudo rm docker-compose-*.yml && wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install.sh | sudo bash
+sudo rm /usr/src/dappnode/DNCORE/docker-compose-*.yml && wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.2/dappnode_install.sh | sudo bash
 ```
 
 ***
