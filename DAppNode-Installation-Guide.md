@@ -51,18 +51,18 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 For this example we'll be installing DAppNode on a [Digital Ocean](https://www.digitalocean.com/) droplet, but the process should work in any other Ubuntu Server 18.04. We strongly recommend use 8GB+ and a 160Gb+ SSD hard drive.
 
 ### 2.1. Install DAppNode and its dependencies
-Install the prerequisites (docker and docker-compose):
+Install the prerequisites (docker and docker-compose): (If you already have docker  and docker compose in your server  or you want  to install it by any other mean , you can skip this step
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install_pre.sh | sudo bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install_pre.sh | sudo bash
 ```
 Install DAppNode
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install.sh | sudo bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install.sh | sudo bash
 ```
 If you have an static IP and want to set it up right from the connection, then run the command with the following variable
 
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install.sh | sudo STATIC_IP="your static IP" bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install.sh | sudo STATIC_IP="your static IP" bash
 ```
 
  When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
@@ -86,15 +86,12 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 
 # 3. How to restore an installed DAppNode to the latest version:
 
-First update the `.dappnode_profile` which controls the versions that need to be installed.
+Execute this command in the DAppNode terminal, this will update the core packages to the latest versions  without erasing any data from your volumes. 
+
 ```
-sudo wget -O /usr/src/dappnode/DNCORE/.dappnode_profile "https://raw.githubusercontent.com/dappnode/DAppNode_Installer/master/build/scripts/.dappnode_profile"
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install.sh | sudo UPDATE=true bash
 ```
 
-Then, delete the current docker-compose files and run the DAppNode installer :
-```
-sudo rm /usr/src/dappnode/DNCORE/docker-compose-*.yml && wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.3/dappnode_install.sh | sudo bash
-```
 
 ***
 
