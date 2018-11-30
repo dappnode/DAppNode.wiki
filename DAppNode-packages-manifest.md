@@ -7,6 +7,7 @@ This document describes the DAppNode packages manifest and the different fields 
 * `name` Name of the DApp Package. It should follow the ENS domain naming format. For more information, check the [ENS documentation](https://docs.ens.domains/en/latest/introduction.html).
 
 * `version` The version of the package. It must follow the [semver](https://semver.org/) semantic versioning.
+Please take in account that the package version is not the internal version of the package you want to upload. We use Aragon Package Manager, and it only lets starting with version 1 and increment one by one. Valid initial versions are 1.0.0, 0.1.0 or 0.0.1
 
 * `description` Short description of the package.
 
