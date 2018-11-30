@@ -71,6 +71,10 @@ docker save ipfsconsortium.dnp.dappnode.eth:0.0.1 | xz -e9vT0 > ipfsconsortium.d
 }
 ```
 
+Please take in account that the package version is not the internal version of the package you want to upload. 
+We use Aragon package manager, and it only lets starting with version 1 and increment one by one. Valid initial versions are 1.0.0, 0.1.0 or 0.0.1
+
+
 7. Upload the manifest to IPFS
 ```
 /ipfs/QmYJsfqGFeKSMz3584yEKoidTkvMiC4CTxwAa4kMVyqgsm
