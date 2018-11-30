@@ -82,6 +82,14 @@ Navigate to [my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth) to acc
 
 * Go to IPFS by entering [http://my.ipfs.dnp.dappnode.eth:5001/webui](http://my.ipfs.dnp.dappnode.eth:5001/webui) into your browser.
 
+The first time you access to it will ask you for your “Custom API address”, just fill the field with this address and you will be connected to your IPFS node, this is the input you have to enter in the field "Is your API in aa port other than 5001? 
+
+```
+/ip4/172.33.1.5/tcp/5001
+
+```
+
+
 ***
 
 # 3. How to restore an installed DAppNode to the latest version:
