@@ -89,6 +89,8 @@ The first time you access to it will ask you for your “Custom API address”, 
 
 ```
 
+### **You can download the Hardware decentralization user guide [here](https://drive.google.com/file/d/1dZ9rlrqb0yWSy6a7POEitEPwATCQ0shk/view?usp=sharing)**
+
 
 ***
 
