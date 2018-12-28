@@ -1,5 +1,9 @@
 # DAppNode is an infrastructure to run dapps
 
+<aside class="notice">
+You must replace `meowmeowmeow` with your personal API key.
+</aside>
+
 1. [How to install DAppNode from an ISO (clean installation)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#1-how-to-install-dappnode-from-an-iso-clean-installation)
 2. [How to install DAppNode on your Ubuntu Server 18.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#2-how-to-install-dappnode-on-your-ubuntu-server-1804)
 3. [How to restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#3-how-to-restore-an-installed-dappnode-to-the-latest-version)
