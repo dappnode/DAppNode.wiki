@@ -4,7 +4,7 @@
 ----------
 
 <p align="center">
-    <img width="400" src="https://github.com/dappnode/DAppNode/raw/master/doc/do-not-install-dappnode-on-your-laptop-min.png" alt="DO NOT INSTALL DAPPNODE ON YOUR LAPTOP">
+    <img width="400" src="https://github.com/dappnode/DAppNode/raw/master/doc/do-not-install-dappnode-on-your-laptop.png" alt="DO NOT INSTALL DAPPNODE ON YOUR LAPTOP">
 </p>
 
 ----------
