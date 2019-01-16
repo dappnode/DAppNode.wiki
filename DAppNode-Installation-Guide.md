@@ -15,7 +15,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 # 1. How to install DAppNode from an ISO:
 
 ### 1.1. Download the image 
-Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.12.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.12/DAppNode-ubuntu-18.04-server-amd64_v0.1.12.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
+Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.13.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.13/DAppNode-ubuntu-18.04-server-amd64_v0.1.13.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
 
 ### 1.2. Burn the ISO in a USB (~8 min) 
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
@@ -57,16 +57,16 @@ For this example we'll be installing DAppNode on a [Digital Ocean](https://www.d
 ### 2.1. Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose): (If you already have docker  and docker compose in your server  or you want  to install it by any other mean , you can skip this step
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.12/dappnode_install_pre.sh | sudo bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.13/dappnode_install_pre.sh | sudo bash
 ```
 Install DAppNode
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.12/dappnode_install.sh | sudo bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.13/dappnode_install.sh | sudo bash
 ```
 If you have an static IP and want to set it up right from the connection, then run the command with the following variable
 
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.12/dappnode_install.sh | sudo STATIC_IP="your static IP" bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.13/dappnode_install.sh | sudo STATIC_IP="your static IP" bash
 ```
 
  When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
@@ -103,7 +103,7 @@ The first time you access to it will ask you for your “Custom API address”, 
 Execute this command in the DAppNode terminal, this will update the core packages to the latest versions  without erasing any data from your volumes. 
 
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.12/dappnode_install.sh | sudo UPDATE=true bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.13/dappnode_install.sh | sudo UPDATE=true bash
 ```
 
 
