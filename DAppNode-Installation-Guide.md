@@ -8,7 +8,13 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 ----------
 
-:warning: **Do not install DAppNode on your laptop**
+
+
+⚠️ **DappNode is intended to use in a server.Do not install DAppNode on your laptop** 
+
+⚠️ If you do so the installation will erase all its content. See details below 
+
+
 
 ***
 
@@ -39,6 +45,8 @@ If the installation succeeded, your system will reboot, you will have to log in 
 <p align="center">
   <img width="640" height="294" src="https://github.com/dappnode/DAppNode/raw/master/doc/dappnode-installation-ending-screen.png" alt="DAppNode installation ending screen">
 </p>
+
+
 
 ### 1.4. Connect to your DAppNode's VPN. 
 To connect use the credentials or navigate to the link shown in the screen. Following this link you will get the instructions to configure your VPN on several platforms 
