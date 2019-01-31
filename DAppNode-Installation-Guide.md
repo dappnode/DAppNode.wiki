@@ -101,7 +101,7 @@ The first time you access to it will ask you for your “Custom API address”, 
 
 ```
 
-### **You can have a look to our user guide[here](https://docs.dappnode.io)**
+### **You can have a look to our user guide [here](https://dappnode.github.io/DAppNodeDocs/)**
 
 
 ***
