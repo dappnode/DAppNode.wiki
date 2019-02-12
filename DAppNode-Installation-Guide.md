@@ -10,7 +10,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 
 
-⚠️ **DappNode is intended to use in a server.Do not install DAppNode on your laptop** 
+⚠️ **DappNode is intended to be installed in a server. Do not install DAppNode on your laptop** 
 
 ⚠️ If you do so the installation will erase all its content. See details below 
 
@@ -24,7 +24,8 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.17.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.17/DAppNode-ubuntu-18.04-server-amd64_v0.1.17.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
 
 ### 1.2. Burn the ISO in a USB (~8 min) 
-Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0), [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0) or [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu#0).
+Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0) or [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0).
+If you are a Linux user, we recommend [Etcher](https://www.balena.io/etcher/).
 
 Please note that these instructions are intended to generate the ISO image in a bootable USB from a Mac, Windows or Linux device , and then install it in a server. **IF YOU EXECUTE THE BOOTABLE USB IN A MACHINE CONTAINING DATA IT WILL BE ERASED**. DAppnode is intended to run 24/7 so if you install it in a laptop or desktop machine and you turn it off it will lose the sync.  
 
