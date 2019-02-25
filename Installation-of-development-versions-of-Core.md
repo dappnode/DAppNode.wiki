@@ -6,7 +6,7 @@ This is a guide to show you how to build and install specific development branch
 
 Install the prerequisites (docker and docker-compose) like in the normal installation:
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.1/dappnode_install_pre.sh | sudo bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.17/dappnode_install_pre.sh | sudo bash
 ```
 
 ## Export variables of the development versions
@@ -24,7 +24,7 @@ You can check the [.dappnode_profile](https://github.com/dappnode/DAppNode_Insta
 
 Run the install command also logged as root (be careful not to pipe it to `sudo bash`):
 ```
-wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.1/dappnode_install.sh | bash
+wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.17/dappnode_install.sh | bash
 ```
 
 The script will automatically build the development versions and install the rest.
