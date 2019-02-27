@@ -11,13 +11,18 @@ Once installation is complete, restart Network Manager by typing:
     sudo service network-manager restart
 
 
-
 # MacOS
 
+Recommended client -> Tunnelblick https://tunnelblick.net/
+
 # iOS
+
+Recommended client -> OpenVPN Connect https://itunes.apple.com/us/app/openvpn-connect/id590379981?mt=8
 
 # Android
 
 
 
 # Windows
+
+Recommended client -> OpenVPN (community installer) https://openvpn.net/community-downloads/
