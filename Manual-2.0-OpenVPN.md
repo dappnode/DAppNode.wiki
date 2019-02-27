@@ -12,7 +12,7 @@ Once installation is complete, restart Network Manager by typing:
 
 
 
-# OSX
+# MacOS
 
 # iOS
 
