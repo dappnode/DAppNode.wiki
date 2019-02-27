@@ -20,14 +20,51 @@ Recommended client -> OpenVPN Connect https://itunes.apple.com/us/app/openvpn-co
 
 # Android
 
-Install **OpenVPN for Android** from [Google Play](https://play.google.com/store/apps/details?id=de.blinkt.openvpn) or [F-Droid](https://f-droid.org/en/packages/de.blinkt.openvpn/)
+Install **OpenVPN for Android** from [Google Play](https://play.google.com/store/apps/details?id=de.blinkt.openvpn) or [F-Droid](https://f-droid.org/en/packages/de.blinkt.openvpn/):
+
 <p align="center">
     <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android1.jpg">
 </p>
-Download the OpenVPN profile from the URL or scanned QR code
+
+Download the OpenVPN profile from the URL or scanned QR code:
+
 <p align="center">
     <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android2.jpg">
 </p>
+
+Open the downloaded file and import it to the application, then save it with your preferred name:
+
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android3.jpg">
+</p>
+
+Select the saved profile to connect to it:
+
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android4.jpg">
+</p>
+
+Accept the connection request:
+
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android5.jpg">
+</p>
+
+You should see a connection log similar to this:
+
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android6.jpg">
+</p>
+
+Once connected, you should be able to browse the DAppNode Admin page:
+
+[http://my.admin.dnp.dappnode.eth](http://my.admin.dnp.dappnode.eth)
+
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android7.jpg">
+</p>
+
+
 
 # Windows
 
