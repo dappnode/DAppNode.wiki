@@ -21,7 +21,9 @@ Recommended client -> OpenVPN Connect https://itunes.apple.com/us/app/openvpn-co
 
 # Android
 
-
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/android1.png">
+</p>
 
 # Windows
 
