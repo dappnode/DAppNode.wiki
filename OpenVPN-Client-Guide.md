@@ -2,6 +2,13 @@
 
 ## Ubuntu / NetworkManager
 
+Run the terminal application:
+
+<p align="center">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu1.jpg">
+</p>
+
+
 Install OpenVPN and plugin for NetworkManager:
 
     sudo apt-get install network-manager-openvpn-gnome openvpn
@@ -9,6 +16,8 @@ Install OpenVPN and plugin for NetworkManager:
 Once installation is complete, restart Network Manager by typing:
 
     sudo service network-manager restart
+
+
 
 # MacOS
 
