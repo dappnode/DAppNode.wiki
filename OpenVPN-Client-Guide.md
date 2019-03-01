@@ -5,7 +5,7 @@
 Run the terminal application:
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu1.jpg">
+    <img width="300" src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu1.png">
 </p>
 
 
