@@ -2,7 +2,7 @@
 
 ## Ubuntu / NetworkManager
 
-Run the terminal application:
+OpenVPN comes installed in Ubuntu recent versions, but to be sure, follow these steps. Run the terminal application:
 
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu1.png">
