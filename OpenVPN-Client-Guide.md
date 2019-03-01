@@ -17,20 +17,33 @@ Once installation is complete, restart Network Manager by typing:
 
     sudo service network-manager restart
 
-
+Go to "Settings -> Network" and click to the "+" button to add a VPN connection:
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu2.png">
 </p>
 
+Select "Import from file..."
+
+ <p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu4.png">
+</p>
+
+Browse the filesystem to select the downloaded file:
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu3.png">
 </p>
-<p align="center">
-    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu4.png">
-</p>
+
+Add the profile with the default settings:
+
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu5.png">
 </p>
+
+Now you can connect selecting the profile from the network tray icon:
+<p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/ubuntu6.png">
+</p>
+
 
 # MacOS
 
