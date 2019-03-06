@@ -103,7 +103,8 @@ Once connected, you should be able to browse the DAppNode Admin page:
 
 # Windows
 
-Download the recommended client for OpenVPN WINDOWS INSTALLER (NSIS) https://openvpn.net/community-downloads/ and follow the steps to install it:
+Download the recommended client for [OpenVPN WINDOWS INSTALLER (NSIS)](https://openvpn.net/community-downloads/) and follow the steps to install it:
+
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows1.png">
 </p>
@@ -116,7 +117,7 @@ Download the recommended client for OpenVPN WINDOWS INSTALLER (NSIS) https://ope
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows3.png">
 </p>
 
-Download the file from the provided link by the DAppNode administrator
+Download the file from the provided link by the DAppNode administrator.
 
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows4.png">
@@ -140,7 +141,7 @@ Select the downloaded file:
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows7.png">
 </p>
 
-Finally, select connect from the tray bar icon menu:
+Finally, select "Connect" from the tray bar icon menu:
 
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows8.png">
