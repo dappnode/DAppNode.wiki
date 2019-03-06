@@ -116,16 +116,32 @@ Download the recommended client for OpenVPN WINDOWS INSTALLER (NSIS) https://ope
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows3.png">
 </p>
 
+Download the file from the provided link by the DAppNode administrator
+
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows4.png">
 </p>
+
+Run the OpenVPN GUI program:
 
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows5.png">
 </p>
 
+Select "Import file..." from the tray bar icon (right click):
+
 <p align="center">
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows6.png">
 </p>
 
+Select the downloaded file:
 
+<p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows7.png">
+</p>
+
+Finally, select connect from the tray bar icon menu:
+
+<p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows8.png">
+</p>
