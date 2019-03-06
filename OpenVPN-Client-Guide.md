@@ -108,4 +108,16 @@ Download the recommended client for OpenVPN (community installer) https://openvp
     <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows1.png">
 </p>
 
+<p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows2.png">
+</p>
+
+<p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows3.png">
+</p>
+
+<p align="center">
+    <img src="https://github.com/dappnode/DAppNode/raw/master/doc/openvpn/windows4.png">
+</p>
+
 
