@@ -1,3 +1,8 @@
+For connecting to DAppNode 0.2.0 OpenVPN, you will need to have a client that supports the protocol in every device with which you´d like to connect to your DAppNode.
+
+Depending on your OS these are the instructions for installing or recommended OpenVPN clients. 
+
+
 # Linux
 
 ## Ubuntu / NetworkManager
@@ -13,7 +18,7 @@ Install OpenVPN and plugin for NetworkManager:
 
     sudo apt-get install network-manager-openvpn-gnome openvpn
 
-Once installation is complete, restart Network Manager by typing:
+Once the installation is complete, restart Network Manager by typing:
 
     sudo service network-manager restart
 
@@ -118,7 +123,7 @@ And it is done, you can just connect to your new OpenVPN now
     <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios9.PNG">
 </p> 
   
-After a few seconds you will see in the OopoenVPN interface that your are connected. You can either connect to your server through the OpoenVPN app or directly from the phone´s "VPN" menu in "Settings"
+After a few seconds, you will see in the OopoenVPN interface that you are connected. You can either connect to your server through the OpoenVPN app or directly from the phone´s "VPN" menu in "Settings"
 
 <p align="center">
     <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios10.PNG">
