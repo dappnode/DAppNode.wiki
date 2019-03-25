@@ -1,5 +1,7 @@
 ----
-@dev notice: Do not change the title of the article as it is referenced in the openvpn UI
+
+*@dev notice: Do not change the title of the article as it is referenced in the openvpn UI*
+
 ----
 
 To connect to DAppNode's 0.2.0 OpenVPN, you will need to have a client that supports the protocol in every device with which you´d like to connect to your DAppNode.
