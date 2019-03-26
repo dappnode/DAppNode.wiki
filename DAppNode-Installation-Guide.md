@@ -4,7 +4,7 @@
 2. [How to install DAppNode on your Ubuntu Server 18.04](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#2-how-to-install-dappnode-on-your-ubuntu-server-1804)
 3. [How to restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#3-how-to-restore-an-installed-dappnode-to-the-latest-version)
 
-While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized severs. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
+While you can run DAppNode on a Virtual Private Server (VPS), we **highly encourage you to run DAppNode on your own physical server**. The intention of DAppNode is to create a strong network of decentralized servers. Running DAppNode on centralized virtual servers defeats the purpose. 😉That being said, we realize it may be easiest to get started and test the system on a VPS.
 
 ----------
 
@@ -21,7 +21,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 # 1. How to install DAppNode from an ISO:
 
 ### 1.1. Download the image 
-Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.18.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.18/DAppNode-ubuntu-18.04-server-amd64_v0.1.18.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
+Download the image from [DAppNode-ubuntu-18.04-server-amd64_v0.1.21.iso](https://github.com/dappnode/DAppNode/releases/download/v0.1.21/DAppNode-ubuntu-18.04-server-amd64_v0.1.21.iso) or build it [from source](https://github.com/dappnode/DAppNode_Installer) 
 
 ### 1.2. Burn the ISO in a USB (~8 min) 
 Burn the ISO in a USB stick, please follow the official Ubuntu instructions for [MacOS](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-macos#0) or [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0).
@@ -66,16 +66,16 @@ For this example we'll be installing DAppNode on a [Digital Ocean](https://www.d
 ### 2.1. Install DAppNode and its dependencies
 Install the prerequisites (docker and docker-compose): (If you already have docker  and docker compose in your server  or you want  to install it by any other mean , you can skip this step
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.18/dappnode_install_pre.sh | sudo bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.21/dappnode_install_pre.sh | sudo bash
 ```
 Install DAppNode
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.18/dappnode_install.sh | sudo bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.21/dappnode_install.sh | sudo bash
 ```
 If you have an static IP and want to set it up right from the connection, then run the command with the following variable
 
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.18/dappnode_install.sh | sudo STATIC_IP="your static IP" bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.21/dappnode_install.sh | sudo STATIC_IP="your static IP" bash
 ```
 
  When the installation is done and succeeded, you will be given credentials to connect to your DAppNode. Take into account that the chain will take some time to synchronize and you will not be able to do most of the actions before that.
@@ -109,10 +109,10 @@ The first time you access to it will ask you for your “Custom API address”, 
 
 # 3. How to restore an installed DAppNode to the latest version:
 
-Execute this command in the DAppNode terminal, this will update the core packages to the latest versions  without erasing any data from your volumes. 
+Execute this command in the DAppNode terminal, this will update the core packages to the latest versions without erasing any data from your volumes. 
 
 ```
-sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.18/dappnode_install.sh | sudo UPDATE=true bash
+sudo wget -O - https://github.com/dappnode/DAppNode/releases/download/v0.1.21/dappnode_install.sh | sudo UPDATE=true bash
 ```
 
 
