@@ -8,6 +8,11 @@ To connect to DAppNode's 0.2.0 OpenVPN, you will need to have a client that supp
 
 Depending on your OS these are the instructions for installing or recommended OpenVPN clients. 
 
+- [Linux](#Linux)
+- [MacOS](#MacOS)
+- [iOS](#iOS)
+- [Android](#Android)
+- [Windows](#Windows)
 
 # Linux
 
