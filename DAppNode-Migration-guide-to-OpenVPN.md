@@ -30,15 +30,15 @@ These are the recommended Open VPN clients for each OS:
 * Ios: [Open VPN connect](https://itunes.apple.com/us/app/openvpn-connect/id590379981)
 * Windows: [Open VPN (community installer)](https://openvpn.net/community-downloads/)
 * Android: [Open VPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn)
-* Linux: Included in Ubuntu recent versions. 
+* Linux: It's natively included in Ubuntu recent versions. 
 
 ## Open VPN client installation guide
 
-- [Linux](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Linux)
 - [MacOS](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#MacOS)
 - [iOS](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#iOS)
-- [Android](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Android)
 - [Windows](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Windows)
+- [Android](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Android)
+- [Linux](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Linux)
 
 ## How to upgrade to DAppNode 0.2.0 (Open VPN)
 
