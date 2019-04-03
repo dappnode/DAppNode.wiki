@@ -2,7 +2,9 @@
 
 DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers.
 
-In this improvement path, we are proud of pre-releasing DappNode 0.2.0 in which we migrate from l2tp to Open VPN looking for an even more convenient VPN scheme for DAppNode users. Still, ***Please note that this is not yet released to production*** we are working hard to migrate the current user base and release a new ISO and installation script with OpenVPN.  
+In this improvement path, we are proud of pre-releasing DappNode 0.2.0 in which we migrate from l2tp to Open VPN looking for an even more convenient VPN scheme for DAppNode users. 
+
+Still, ***Please note that this is not yet released to production***. We are working hard to migrate the current user base and release a new ISO and installation script with OpenVPN.  
 
 OpenVPN allows a much smoother operation for every user disregardless of their client machine OS. 
 
