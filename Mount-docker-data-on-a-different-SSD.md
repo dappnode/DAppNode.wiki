@@ -2,23 +2,23 @@ If you want to store DAppNode data on a different device, to have more space or 
 
 * Stop Docker service
   
-    systemctl stop docker
+    `systemctl stop docker`
 
 * Create a new mountpoint for docker data. As an example:
 
-    mkdir /data
+    `mkdir /data`
 
 * Add your new device to /etc/fstab. You can identify its UUID using the `blkid` tool. Make sure your device is properly partitioned first. You /etc/fstab should look like this:
 
-    UUID=b311b983-bda6-4e9f-835c-266d40d64f07 /data/ ext4 defaults 0 0
+    `UUID=b311b983-bda6-4e9f-835c-266d40d64f07 /data/ ext4 defaults 0 0`
 
 * Mount your SSD drive
 
-    mount /data
+    `mount /data`
 
 * Move docker data to the mountpoint
 
-    mv /var/lib/docker/* /data/
+    `mv /var/lib/docker/* /data/`
 
 * Edit Docker settings to use the alternative location. Edit `/etc/docker/daemon.json` as follows:
 ```
@@ -28,4 +28,4 @@ If you want to store DAppNode data on a different device, to have more space or 
 ```
 * Restart docker
 
-    systemctl stop docker
+    `systemctl stop docker`
