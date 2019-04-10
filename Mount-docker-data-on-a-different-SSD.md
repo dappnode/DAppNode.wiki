@@ -8,7 +8,7 @@ If you want to store DAppNode data on a different device, to have more space or 
 
     `mkdir /data`
 
-* Add your new device to `/etc/fstab`. You can identify its UUID using the `blkid` tool. Make sure your device is properly partitioned first. You `/etc/fstab` should look like this:
+* Add your new device to `/etc/fstab`. You can identify its UUID using the `blkid` tool. Make sure your device is properly partitioned first. Your new line in `/etc/fstab` should look like this:
 
     `UUID=b311b983-bda6-4e9f-835c-266d40d64f07 /data/ ext4 defaults 0 0`
 
