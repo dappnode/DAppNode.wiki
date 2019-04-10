@@ -28,4 +28,4 @@ If you want to store DAppNode data on a different device, to have more space or 
 ```
 * Restart docker
 
-    `systemctl stop docker`
+    `systemctl start docker`
