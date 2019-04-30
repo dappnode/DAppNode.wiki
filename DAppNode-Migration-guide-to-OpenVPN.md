@@ -2,9 +2,7 @@
 
 DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers.
 
-In this improvement path, we are proud of pre-releasing DappNode 0.2.0 in which we migrate from l2tp to Open VPN looking for an even more convenient VPN scheme for DAppNode users. 
-
-Still, ***Please note that this is not yet released to production***. We are working hard to migrate the current user base and release a new ISO and installation script with OpenVPN.  
+In this improvement path, we are proud of pre-releasing DappNode 0.2.0 in which we migrate from l2tp to Open VPN looking for an even more convenient VPN scheme for DAppNode users.   
 
 OpenVPN allows a much smoother operation for every user disregardless of their client machine OS. 
 
@@ -12,9 +10,9 @@ This is a major change in DAppNode, that breaks compatibility with the current V
 
 ## **Important for every user:**
 
-* l2tp and OpenVPN can't run at the same time, so once you update to Open VPN, either with an installation script or using the ADMIN UI, your old credentials and VPN won´t work anymore
+* **l2tp and OpenVPN can't run at the same time**, so once you update to Open VPN, either with an installation script or using the ADMIN UI, your old credentials and VPN won´t work anymore
 
-* Until you download your new credentials you won't be able to access the Admin UI (see exception in the last bullet point)
+* Until you download your new OpenVPN ready credentials you won't be able to access the Admin UI (see exception in the last bullet point if you have a physical device with WIFI connectivity)
 
 * Credentials generation is slightly different, once you have used an OTP link and downloaded the credentials, those credentials will be expired and you won't be able to download them again, you will get an error if you try to access to an old link that has already been used.
 
@@ -46,8 +44,27 @@ These are the recommended Open VPN clients for each OS:
 
 Now that you already have your OpenVPN client you are ready to update your DAppNode and receive your new OpenVPN credentials. You have three methods to upgrade your DAppNode to Open VPN:
 
-### Via script: 
+### Via ADMIN UI update button
 
+With this method, once you hit the update button, your former l2tp VPN credentials won't be useful anymore and you won´t be able to access the admin UI unless you are connected to the DAppNode Wifi hotspot.
+
+You will need to access your server via ssh, and once you do it, you will get your new credentials in the terminal screen. Please allow 10-15 minutes to make sure that the new packages are installed and running in your machine
+
+In the update process and before hitting update, you will see a warning with a link to this info.
+
+Hit update and wait till the update process ends, please note that the progress bars will never show the process finishing as there is a point in the migration when the ADMIN screen does not refresh data anymore as the connection to VPN is lost. 
+
+To get your new VPN credentials, just open your client device command line and type ssh username@yourServerIP. If you have not changed the username or don't know it, the user would be "root". 
+
+Once you are connected to the server you will find a new URL from which you will be able to download your new credentials file:
+
+1. Access the provided link and download the ovpn file in your client machine.
+
+![](https://i.imgur.com/Dhy9dd5.png)
+
+2. Connect to the newly added Open VPN profile and access again your [ADMIN UI ](http://my.admin.dnp.dappnode.eth/)
+
+### Via script: 
 
 If you can't connect to your DAppNode server connecting to the Dappnode Wifi hotspot, this is the recommended way. If you have ssh access and feel comfortable with the terminal you will immediately get your new credentials.
 
@@ -61,43 +78,27 @@ If you can't connect to your DAppNode server connecting to the Dappnode Wifi hot
 
 4. Connect to the newly added Open VPN profile and access again your [ADMIN UI ](http://my.admin.dnp.dappnode.eth/)
 
-### Via ADMIN UI update button
 
-With this method, once you hit the update button, your former l2tp VPN credentials won't be useful anymore and you won´t be able to access the admin UI unless you are connected to the DAppNode Wifi hotspot.
-
-You will need to access your server via ssh, and once you do it, you will get your new credentials in the terminal screen. 
-
-In the update process and before hitting update, you will see a warning with a link to this info.
-
-Hit update and wait till the update process ends.
-
-Just open your client device command line and type ssh username@yourServerIP. If you have not changed the username or don't know it, the user would be "root". 
-
-Once you are connected to the server you will find a new URL from which you will be able to download your new credentials file:
-
-1. Access the provided link and download the ovpn file in your client machine.
-
-![](https://i.imgur.com/Dhy9dd5.png)
-
-2. Connect to the newly added Open VPN profile and access again your [ADMIN UI ](http://my.admin.dnp.dappnode.eth/)
 
 ### Via WIFI hotspot
 
 If you have a physical DAppNode and can connect your client device to the Wifi hotspot, you will find the process so easy. You can just hit update connected to the server via Wifi not VPN, and at the end of the update you just have to go to devices and copy the new admin link to download and install your VPN credentials to connect to your DAppNode when you do not have access to the Wifi hotspot. 
 
 ## Troubleshooting
+
+This section will be continuously updated as we detect more common issues:
   
-* I do not get a QR link after running the installation script 
+### After connecting via ssh to my machine I get old L2TP credentials that can't be opened in my OpenVPN client. 
 
-    Reconnect to the server via ssh and you should get it
+The new VPN package has not finished the installation and it is not running yet, so you get old credentials again. Just wait a few minutes and connect again via SSH. Once the new VPN package is running you will get your brand new OpenVPN credentials. 
 
-* The admin credentials expired 
+### I have a message in the console saying that admin credentials expired 
 
-    Connect via ssh to the server and run the command dappnode_get dappnode_admin
+    Once a file with credentials is downloaded the link expires and you see that message. If for any reason you need to get new credentials, connect via ssh to the server and run the command dappnode_get dappnode_admin
 
-* I can´t import the file in Linux
+### I can´t import the file in Linux Open VPN client.
 
-    Make sure you have the network-manager-openvpn package installed. (see instructions for Linux in this article)
+    Make sure you have the network-manager-openvpn and network-manager-openvpn-gnome packages installed. See instructions for [Linux here](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Linux)
     
 
 
