@@ -107,7 +107,8 @@ The new VPN package has not finished the installation and it is not running yet,
 
 ### I have a message in the console saying that admin credentials expired 
 
-Once a file with credentials is downloaded the link expires and you see that message. If for any reason you need to get new credentials, connect via ssh to the server and run the command dappnode_get dappnode_admin
+Once a file with credentials is downloaded the link expires and you see that message. If for any reason you need to get new credentials, connect via ssh to the server and run the command dappnode_get dappnode_admin . 
+If you get a "command not found" message you can run ```docker exec -ti DAppNodeCore-vpn.dnp.dappnode.eth vpncli get dappnode_admin```
 
 ### I can´t import the file in Linux Open VPN client.
 
