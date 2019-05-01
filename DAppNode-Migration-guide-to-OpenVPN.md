@@ -14,6 +14,8 @@ This is a major change in DAppNode, that breaks compatibility with the current V
 
 * Until you download your new OpenVPN ready credentials you won't be able to access the Admin UI (see exception in the last bullet point if you have a physical device with WIFI connectivity)
 
+* The update screen will never show the end of the update as the VPN connection will be lost when the new package is installed and the ADMIN UI will stop refreshing.
+
 * Credentials generation is slightly different, once you have used an OTP link and downloaded the credentials, those credentials will be expired and you won't be able to download them again, you will get an error if you try to access to an old link that has already been used.
 
 * All your created devices in the former VPN version will be erased and you will have to create them again once updated to open VPN, sorry for this, we thought in a way to avoid it but it was not possible. 
@@ -30,7 +32,7 @@ This is a major change in DAppNode, that breaks compatibility with the current V
 4. Copy paste the new link you will get with your OpenVPN credentials, access to it and download the credentials file (.ovpn) 
 5. Double click the credentials file you just obtained in the previous step.
 6. Your OpenVPN client will import the file and you can already click in "connect"
-7. Once connected you can type http://my.dappnode to access the UI (the old link http://my.admin.dnp.dappnoded.eth also works) 
+7. Once connected you can type http://my.dappnode to access the UI (the old link http://my.admin.dnp.dappnoded.eth also works). If you don´t see the complete interface just refresh the screen. 
 7. Welcome to your DAppNode 0.2.0! 
 
 If you have your DAppNode installed in a physical server with WIFI connectivity, after step 3 you will be able to connect again to your DAppNode 0.2.0 via Wifi and you can generate your new OpenVPN credentials from the devices tab. 
@@ -69,7 +71,9 @@ In the update process and before hitting update, you will see a warning with a l
 
 Hit update and wait till the update process ends, please note that the progress bars will never show the process finishing as there is a point in the migration when the ADMIN screen does not refresh data anymore as the connection to VPN is lost. 
 
-To get your new VPN credentials, just open your client device command line and type ssh username@yourServerIP. If you have not changed the username or don't know it, the user would be "root". 
+To get your new VPN credentials, you have to login in your server either connecting a keyboard and a screen if you have it physically or via SSH if your DAppNode is installed in a VPS. Of course, if you have the port 22 of the network of your server opened you can connect to it also via ssh so you do not have o connect the keyboard/screen.  
+
+To connect via ssh just open your client device command line and type ssh username@yourServerIP. If you have not changed the username or don't know it, the user would be "root". 
 
 Once you are connected to the server you will find a new URL from which you will be able to download your new credentials file:
 
