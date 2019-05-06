@@ -44,7 +44,7 @@ These are the recommended Open VPN clients for each OS:
 - [Android](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Android)
 - [Linux](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Linux)
 
-### Step 2: How to upgrade to DAppNode 0.2.0 (Open VPN)
+### Step 2: How to upgrade to DAppNode v0.2.0 (Open VPN)
 
 Now that you already have your OpenVPN client you are ready to update your DAppNode and receive your new OpenVPN credentials. You have three methods to upgrade and regain access to your DAppNode with Open VPN:
 
