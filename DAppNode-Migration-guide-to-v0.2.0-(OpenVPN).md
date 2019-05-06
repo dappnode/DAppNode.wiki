@@ -1,6 +1,6 @@
 # DAppNode Migration guide to v0.2.0  
 
-DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That's why we are  releasing DappNode 0.2.0, which includes a switch from l2tp to Open VPN. This is a more convenient VPN scheme for DAppNode users. 
+DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That's why we are  releasing DappNode v0.2.0, which includes a switch from l2tp to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
 
 We are committed to make the user experience as easy as possible, and by following this guide you will be able to upgrade despite the major change that breaks compatibility with the current VPN system without any trouble.
 
