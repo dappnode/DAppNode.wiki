@@ -1,12 +1,12 @@
 # DAppNode Migration guide to v0.2.0  
 
-DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That is why we are releasing DappNode v0.2.0, which includes a switch from l2tp to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
+DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That is why we are releasing DappNode v0.2.0, which includes a switch from L2TP to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
 
 We are committed to make the user experience as easy as possible, and by following this guide you will be able to upgrade despite the major change that breaks compatibility with the current VPN system without any trouble.
 
 #### **Important warning:**
 
-:warning: **l2tp and OpenVPN can't run at the same time**, so once you update to OpenVPN, either with an installation script or using the ADMIN UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
+:warning: **L2TP and OpenVPN can not run at the same time**, so once you update to OpenVPN, either with an installation script or using the ADMIN UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
 
 ## Quickguide
 Refer to the sections below for more detailed information
@@ -20,7 +20,7 @@ Refer to the sections below for more detailed information
 6. Double click the credentials file you just obtained in the previous step.
 7. Your OpenVPN client will import the file and you can already click in "connect"
 8. Once connected you can type http://my.dappnode to access the UI (the old link http://my.admin.dnp.dappnoded.eth also works). If you don't see the complete interface just refresh the screen -the old interface might be in cache-. 
-9. Welcome to your DAppNode 0.2.0! 
+9. Welcome to your DAppNode v0.2.0! 
 
 
 
