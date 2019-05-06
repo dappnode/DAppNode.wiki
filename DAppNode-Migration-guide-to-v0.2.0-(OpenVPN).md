@@ -1,13 +1,12 @@
 # DAppNode Migration guide to v0.2.0  
 
-DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That's why we are  releasing DappNode v0.2.0, which includes a switch from l2tp to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
+DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That is why we are releasing DappNode v0.2.0, which includes a switch from l2tp to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
 
 We are committed to make the user experience as easy as possible, and by following this guide you will be able to upgrade despite the major change that breaks compatibility with the current VPN system without any trouble.
 
 #### **Important warning:**
 
-:warning: **l2tp and OpenVPN can't run at the same time**, so once you update to Open VPN, either with an installation script or using the ADMIN UI, your old credentials and VPN won't work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your phisical device or not :warning:
-
+:warning: **l2tp and OpenVPN can't run at the same time**, so once you update to OpenVPN, either with an installation script or using the ADMIN UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
 
 ## Quickguide
 Refer to the sections below for more detailed information
