@@ -12,7 +12,7 @@ We are committed to make the user experience as easy as possible, and by followi
 Refer to the sections below for more detailed information
 
 1. Get an OpenVPN client for your machine (see [recommended clients and download links below](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#step-1-install-an-openvpn-client))
-2. Execute the migration (either through the ADMIN UI hitting the "Update" button or via script connecting via ssh to your console)
+2. Execute the migration (either through the [ADMIN UI hitting the "Update" button](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-2-via-admin-ui-update-button) or via script connecting via ssh to your console)
 3. Allow some minutes to complete the installation. Please note that :warning: **The update progress indicator will never show the end of the update. Since a new VPN package will be installed, the current VPN connection will be lost and the ADMIN UI will stop refreshing. Allow for a couple of minutes after this happens to make sure all packages are installed correctly and proceed to the next step** :warning:
 
 4. Connect to your machine via a) ssh (if you don't have physical access to your DAppNode) or b) Wifi Hotspot (if you have access to your physical machine)
