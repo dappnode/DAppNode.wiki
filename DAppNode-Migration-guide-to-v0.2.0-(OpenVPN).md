@@ -80,7 +80,7 @@ In case you have problems accessing check that you have the ports of the router 
 
 If you feel comfortable with the terminal/command line or can not connect to your DAppNode server through the WIFI hotspot, you can do the update and immediately get your new OpenVPN credentials following the next steps:
 
-* Open your server terminal and run the following command ```sudo wget -O - https://raw.githubusercontent.com/dappnode/DAppNode_Installer/debian/build/dappnode/scripts/dappnode_install.sh | sudo UPDATE=true bash``` 
+* Open your server terminal and run the following command ```sudo wget -O - https://installer.dappnode.io | sudo UPDATE=true bash``` 
 You can do this directly over your server connecting a keyboard and a screen or connecting through ssh.
 
 * In both cases you will get a new link and QR to the web from where you have to download your new credentials
@@ -89,7 +89,7 @@ You can do this directly over your server connecting a keyboard and a screen or 
 
 In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#i-cant-access-the-credentials-otp-web-link-to-download-the-ovpn-file)
 
-* Download the file, double click it and you will be connected to your newly added OpenVPN profile (provided that you already have installed the your OpenVPN client in step 1).
+* Download the file, double click it and you will be connected to your newly added OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
 * Access again your [Admin UI](http://my.dappnode).
 
@@ -99,7 +99,7 @@ If something goes wrong make sure you check the Troubleshooting section below!
 
 This section will be continuously updated as we detect more common issues:
   
-#### After connecting via ssh or loggin in to my machine I get old L2TP credentials that can't be opened in my OpenVPN client. 
+#### After connecting via ssh or logging to my machine I get old L2TP credentials that can't be opened in my OpenVPN client. 
 
 The new VPN package has not finished the installation and it is not running yet, so you get old credentials again. Just wait a few minutes and connect again via SSH. Once the new VPN package is running you will get your brand new OpenVPN credentials. You can check that the migration has been correctly performed and that you are getting the new OpenVPN credentials by typing in the server terminal ```docker ps --format "{{.Image}}"``` and checking that the installed core packages have the mention 0.2.x
 
@@ -118,7 +118,7 @@ ethforward.dnp.dappnode.eth:0.2.0
 
 #### I can't access the credentials OTP web link to download the .ovpn file
 
-For the credentials file to be correctly donwloaded you need to have port 8090 TCP opened, please check that the following ports are opened in the router to which your server is connected
+For the credentials file to be correctly downloaded you need to have port 8090 TCP opened, please check that the following ports are opened in the router to which your server is connected
 
 
 | Service       | TCP   | UDP       |
