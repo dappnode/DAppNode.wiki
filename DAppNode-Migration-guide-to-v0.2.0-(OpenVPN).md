@@ -103,7 +103,7 @@ This section will be continuously updated as we detect more common issues:
 
 The new VPN package has not finished the installation and it is not running yet, so you get old credentials again. Just wait a few minutes and connect again via SSH. Once the new VPN package is running you will get your brand new OpenVPN credentials. You can check that the migration has been correctly performed and that you are getting the new OpenVPN credentials by typing in the server terminal ```docker ps --format "{{.Image}}"``` and checking that the installed core packages have the mention 0.2.x
 
-````
+```
 root@DAppNode:# docker ps --format "{{.Image}}"
 wifi.dnp.dappnode.eth:0.2.0
 ipfs.dnp.dappnode.eth:0.2.0
