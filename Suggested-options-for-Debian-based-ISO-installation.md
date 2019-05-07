@@ -1,4 +1,4 @@
-*Note* by following this instructions you will erase ALL your server's disk contents.
+*Note* by following these instructions you will erase ALL your server's disk contents.
 
 1. **Select a language** - Language: [English]
 2. **Select your location** - Country, territory or area: [United States or your own]
