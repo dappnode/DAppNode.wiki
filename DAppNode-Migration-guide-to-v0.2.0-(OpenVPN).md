@@ -2,13 +2,13 @@
 
 DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That is why we are releasing DAppNode v0.2.0, which includes a switch from L2TP to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
 
-We are committed to make the user experience as easy as possible. By following this guide you will be able to upgrade without any troubles despite the major change that breaks compatibility with the current VPN system.
+We are committed to making the user experience as easy as possible. By following this guide you will be able to upgrade without any troubles despite the major change that breaks compatibility with the current VPN system.
 
 #### **Important warning:**
 
-:warning: **L2TP and OpenVPN can not run at the same time**, so once you update to OpenVPN, either with an installation script or using the Admin UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
+:warning: **L2TP and OpenVPN cannot run at the same time**, so once you update to OpenVPN, either with an installation script or using the Admin UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
 
-## Quickguide
+## Quick guide
 Refer to the sections below for more detailed information
 
 1. Get an OpenVPN client for your machine (see [recommended clients and download links below](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#step-1-install-an-openvpn-client)). **If you usually connect via WIFI and do not use the VPN you can skip this step.**
@@ -16,7 +16,7 @@ Refer to the sections below for more detailed information
 3. Allow some minutes to complete the installation. Please note that :warning: **The update progress indicator will never show the end of the update. Since a new VPN package will be installed, the current VPN connection will be lost and the Admin UI will stop refreshing. Allow for a couple of minutes after this happens to make sure all packages are installed correctly and proceed to the next step** :warning:
 
 4. Connect to your machine via a) ssh (if you do not have physical access to your DAppNode) b) WIFI Hotspot (if you have access to your physical machine) c) connecting a keyboard and a screen to your DAppNode and logging in.
-5. After you connect via ssh or logging in to your server, you will immediately receive a link to your new OpenVPN credentials. Copy paste and access it to download the credentials file (.ovpn). If you are connected via WIFI you can get your new link to download the OpenVPN credentials from the devices tab. 
+5. After you connect via ssh or logging into your server, you will immediately receive a link to your new OpenVPN credentials. Copy paste and access it to download the credentials file (.ovpn). If you are connected via WIFI you can get your new link to download the OpenVPN credentials from the devices tab. 
 6. Double click the credentials file you just obtained in the previous step.
 7. Your OpenVPN client will import the file and you can already click in "connect".
 8. Once connected you can type http://my.dappnode to access the UI. If you do not see the complete interface just refresh the screen -the old interface might be in cache! 
@@ -46,7 +46,7 @@ There are three methods depending on your level of comfort or your setup:
 
 1. [Without VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-1-via-wifi-hotspot-no-vpn-connection). The easiest way if you can connect to your DAppNode via the built-in WIFI hotspot.
 2. [Through VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-2-connected-through-vpn). **The standard way if you connect through a client device**.
-3. [Via Script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh). If you are comfortable with the terminal/command line, and have physical or ssh access to your server. 
+3. [Via Script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh). If you are comfortable with the terminal/command line, and have physical or ssh access to your server. **This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room]**(https://riot.im/app/#/room/#DAppNode:matrix.org) before.
 
 #### Method 1: via WIFI hotspot (No VPN Connection)
 
@@ -56,17 +56,19 @@ If you have a physical DAppNode and can connect your client device to the WIFI h
 
 #### Method 2: Connected through VPN
 
-:warning: **L2TP and OpenVPN can not run at the same time**, so once you update to OpenVPN, either with an installation script or using the Admin UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
+:warning: **L2TP and OpenVPN cannot run at the same time**, so once you update to OpenVPN, either with an installation script or using the Admin UI, your old credentials and VPN will not work anymore and you will not be able to access the Admin UI. But **worry not**! Below you will find how to get credentials for OpenVPN whether you have access to your physical device or not :warning:
 
 * You will find an `update` button in your Admin UI. After installing your OpenVPN client, go ahead, hit that `update` button!
 * ⚠️  **The update progress indicator will never show the end of the update. Since a new VPN package will be installed, the current VPN connection will be lost and the Admin UI will stop refreshing. Allow for a few minutes after this happens to make sure all packages are installed correctly and proceed to the next step** ⚠️ 
 
-* As noted above after a while after hitting update you will be disconnected from the old VPN. Please wait 5 minutes (aprox.) to make sure that all the new packages are deployed, and you can get the new credentials you need.  You can get them in 3 ways, depending on whether you have physical access to your machine and can connect your client device to the WIFI hotspot or not:
+* As noted above after a while after hitting update you will be disconnected from the old VPN. Please wait 5 minutes (approx.) to make sure that all the new packages are deployed, and you can get the new credentials you need.  You can get them in 3 ways, depending on whether you have physical access to your machine and can connect your client device to the WIFI hotspot or not:
     * **I can access my server device and connect my client to the WIFI hotspot**. In this case, connect to the WIFI hotspot and generate new credentials under the `devices` tab. 
     * **I can physically access my server device but not connect to the WiFi hotspot**. Connecting a keyboard and a screen and logging in to your DAppNode will show you a new link and QR from where you can download your new OpenVPN credentials. 
     * **I cannot physically access my DAppNode**. You need to access your machine via ssh and you will get your new credentials in the terminal screen. To connect via ssh just open your client device command line/terminal and type `ssh username@yourServerIP`.
 
-* Once you are connected to the server through one of methods 2-3 above you will find a new URL from which you will be able to download your new credentials file. Access the provided link and download the ovpn file in your client machine. In case you can connect via WIFI, you can directly get the new credentials from the devices tab. When you enter the new credentials link you will see this screen. 
+* Once you are connected to the server through one of the methods 2-3, above you will find a new URL from which you will be able to download your new credentials file. Access the provided link and download the ovpn file in your client machine. In case you can connect via WIFI, you can directly get the new credentials from the devices tab. When you enter the new credentials link you will see this screen. 
+
+To prevent man in the middle attacks this file is sent encrypted and decrypted in the browser, to allow this remember that port 8090 TCP should be opened if you do not have UpnP enabled in your router. Port 1194 UDP should also be opened to allow the OpenVPN connection to be established
 
 ![](https://i.imgur.com/Dhy9dd5.png)
 
@@ -74,7 +76,7 @@ In case you have problems accessing check that you have the ports of the router 
 
 * Download the file, double click on it and you will be connected to your new OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
-* Access again your [Admin UI](http://my.dappnode).
+* Access again to your [Admin UI](http://my.dappnode).
 
 #### Method 3: Via script with physical access or via ssh 
 
@@ -83,7 +85,9 @@ If you feel comfortable with the terminal/command line or can not connect to you
 * Open your server terminal and run the following command ```sudo wget -O - https://installer.dappnode.io | sudo UPDATE=true bash``` 
 You can do this directly over your server connecting a keyboard and a screen or connecting through ssh.
 
-* In both cases you will get a new link and QR to the web from where you have to download your new credentials
+**This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room]**(https://riot.im/app/#/room/#DAppNode:matrix.org) before.
+
+* In both cases (connecting via ssh or logging into your server) you will get a new link and QR to the web from where you have to download your new credentials
 
 ![](https://i.imgur.com/Dhy9dd5.png)
 
@@ -91,9 +95,9 @@ In case you have problems accessing check that you have the ports of the router 
 
 * Download the file, double click it and you will be connected to your newly added OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
-* Access again your [Admin UI](http://my.dappnode).
+* Access again to your [Admin UI](http://my.dappnode).
 
-If something goes wrong make sure you check the Troubleshooting section below!
+If something goes wrong, make sure you check the Troubleshooting section below!
 
 ## Troubleshooting
 
