@@ -70,9 +70,9 @@ If you have a physical DAppNode and can connect your client device to the WIFI h
 
 ![](https://i.imgur.com/Dhy9dd5.png)
 
-In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file]()
+In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#i-cant-access-the-credentials-otp-web-link-to-download-the-ovpn-file)
 
-* Download the file, double click on it and you will be connected to your new OpenVPN profile (provided that you already have installed the your OpenVPN client in step 1).
+* Download the file, double click on it and you will be connected to your new OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
 * Access again your [Admin UI](http://my.dappnode).
 
