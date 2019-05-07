@@ -16,7 +16,8 @@
 15. **Partition disk** - Amount of volume group to use for guided partitioning: [Continue]
 16. **Partition disk** - Write the changes to disks? [Yes]
 17. **Install the GRUB boot loader on a hard disk** - Install the GRUB boot loader to the master boot record? [Yes]
-18. **Install the GRUB boot loader on a hard disk** - /dev/sda (or the disk selected above) 
+18. **Install the GRUB boot loader on a hard disk** - [/dev/sda (or the disk selected above)]
+19. **Your public IP** - [Leave blank]
 20. **Finish the installation** - Installation complete [continue]
 
 Resume DAppNode's installation [DAppNode Installation Guide #14 Connect to your dappnode vpn](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#14-connect-to-your-dappnodes-vpn)
