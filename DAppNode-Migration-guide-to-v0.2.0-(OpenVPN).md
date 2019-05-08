@@ -76,13 +76,16 @@ In case you have problems accessing check that you have the ports of the router 
 
 * Download the file, double click on it and you will be connected to your new OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
-* Access again to your [Admin UI](http://my.dappnode).
+* Access again to your Admin UI [http://my.dappnode](http://my.dappnode).
 
 #### Method 3: Via script with physical access or via ssh 
 
 If you feel comfortable with the terminal/command line or can not connect to your DAppNode server through the WIFI hotspot, you can do the update and immediately get your new OpenVPN credentials following the next steps:
 
-* Open your server terminal and run the following command ```sudo wget -O - https://installer.dappnode.io | sudo UPDATE=true bash``` 
+* Open your server terminal and run the following command 
+```
+sudo wget -O - https://installer.dappnode.io | sudo UPDATE=true bash
+``` 
 You can do this directly over your server connecting a keyboard and a screen or connecting through ssh.
 
 **This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room]**(https://riot.im/app/#/room/#DAppNode:matrix.org) before.
@@ -95,7 +98,7 @@ In case you have problems accessing check that you have the ports of the router 
 
 * Download the file, double click it and you will be connected to your newly added OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
-* Access again to your [Admin UI](http://my.dappnode).
+* Access again to your Admin UI [http://my.dappnode](http://my.dappnode).
 
 If something goes wrong, make sure you check the Troubleshooting section below!
 
