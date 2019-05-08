@@ -88,7 +88,7 @@ sudo wget -O - https://installer.dappnode.io | sudo UPDATE=true bash
 ``` 
 You can do this directly over your server connecting a keyboard and a screen or connecting through ssh.
 
-**This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room]**(https://riot.im/app/#/room/#DAppNode:matrix.org) before.
+**This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room](https://riot.dappnode.io) before.**
 
 * In both cases (connecting via ssh or logging into your server) you will get a new link and QR to the web from where you have to download your new credentials
 
