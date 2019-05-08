@@ -68,7 +68,7 @@ If you have a physical DAppNode and can connect your client device to the WIFI h
 
 * Once you are connected to the server through one of the methods 2-3, above you will find a new URL from which you will be able to download your new credentials file. Access the provided link and download the ovpn file in your client machine. In case you can connect via WIFI, you can directly get the new credentials from the devices tab. When you enter the new credentials link you will see this screen. 
 
-To prevent man in the middle attacks this file is sent encrypted and decrypted in the browser, to allow this remember that port 8090 TCP should be opened if you do not have UpnP enabled in your router. Port 1194 UDP should also be opened to allow the OpenVPN connection to be established
+To prevent man in the middle attacks this file is sent encrypted and decrypted in the browser, to allow this remember that port 8090 TCP should be opened if you do not have UPnP enabled in your router. Port 1194 UDP should also be opened to allow the OpenVPN connection to be established
 
 ![](https://i.imgur.com/Dhy9dd5.png)
 
