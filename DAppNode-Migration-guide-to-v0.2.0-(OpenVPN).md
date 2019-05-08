@@ -46,7 +46,7 @@ There are three methods depending on your level of comfort or your setup:
 
 1. [Without VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-1-via-wifi-hotspot-no-vpn-connection). The easiest way if you can connect to your DAppNode via the built-in WIFI hotspot.
 2. [Through VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-2-connected-through-vpn). **The standard way if you connect through a client device**.
-3. [Via Script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh). If you are comfortable with the terminal/command line, and have physical or ssh access to your server. **This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room]**(https://riot.im/app/#/room/#DAppNode:matrix.org) before.
+3. [Via Script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh). If you are comfortable with the terminal/command line, and have physical or ssh access to your server. **This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room](https://riot.dappnode.io) before.**
 
 #### Method 1: via WIFI hotspot (No VPN Connection)
 
