@@ -34,7 +34,7 @@ You can choose between two methods to install DAppNode:
 
 ## How to install DAppNode from an ISO
 
-Download the image from [DAppNodeISO](https://iso.dappnode.io) or [build it from source](https://github.com/dappnode/DAppNode_Installer)
+Download the image from [DAppNodeISO](https://github.com/dappnode/DAppNode/releases/download/v0.2.1/DAppNode-v0.2.1-debian-buster-amd64.iso) or [build it from source](https://github.com/dappnode/DAppNode_Installer)
 
 ### Burn the ISO in a USB (~8 min)
 
