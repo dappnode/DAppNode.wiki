@@ -44,6 +44,12 @@
       "examples": ["dncore"],
       "pattern": "^(dncore|service|library)$"
     },
+    "chain": {
+      "type": "string",
+      "description": "Indicate that this DNP is a blockchain node so the Admin UI shows its syncing status",
+      "examples": ["ethereum", "bitcoin", "monero"],
+      "pattern": "^(ethereum|bitcoin|monero)$"
+    },
     "image": {
       "type": "object",
       "title": "The DNP Image Schema",
@@ -81,6 +87,20 @@
             "pattern": "^[^s\\]+:/[^s\\]+$"
           }
         },
+        "external_vol": {
+          "type": "array",
+          "description": "DNP external volume mappings, volumes have been created outside of this DNP's compose",
+          "items": {
+            "type": "string",
+            "description": "Docker volumes short syntax HOST:CONTAINER:ro mapping. See https://docs.docker.com/compose/compose-file/#external",
+            "examples": [
+              "dncore_ethchaindnpdappnodeeth_data:/app/.ethchain:ro",
+              "nginxproxydnpdappnodeeth_vhost.d:/etc/nginx/vhost.d",
+              "nginxproxydnpdappnodeeth_html:/usr/share/nginx/html"
+            ],
+            "pattern": "^[^s\\]+:/[^s\\]+$"
+          }
+        },
         "ports": {
           "type": "array",
           "description": "DNP port mappings",
@@ -104,28 +124,68 @@
             ]
           }
         },
+        "labels": {
+          "type": "array",
+          "description": "Labels to be added to the DNP's docker container.",
+          "items": {
+            "type": "string",
+            "description": "Use reverse-DNS notation to prevent label conflicts. See https://docs.docker.com/compose/compose-file/#labels-2",
+            "examples": [
+              "com.example.description=Accounting webapp",
+              "com.example.department=Finance",
+              "com.example.label-with-empty-value"
+            ]
+          }
+        },
         "privileged": {
           "type": "boolean",
           "description": "Grant the DNP (almost) all the capabilities of their host machine, regarding kernel features and device access. See https://blog.docker.com/2013/09/docker-can-now-run-within-docker/"
         },
         "restart": {
           "type": "string",
-          "title": "The Restart Schema",
           "description": "Docker restart policy, 'always' is highly recommended. See https://docs.docker.com/compose/compose-file/#restart",
           "examples": ["always"],
           "pattern": "^(no|always|on-failure|unless-stopped)$"
         },
         "subnet": {
           "type": "string",
-          "description": "##### EDU: help requested",
+          "description": "Specify the subnet. See https://docs.docker.com/compose/compose-file/#ipv4_address-ipv6_address",
           "examples": ["172.33.0.0/16"],
-          "pattern": "##### EDU"
+          "pattern": "^(?:[0-9]{1,3}.){3}[0-9]{1,3}/[0-9]+$"
         },
         "ipv4_address": {
           "type": "string",
           "description": "Specify a static IP address for containers for this service when joining the network. See https://docs.docker.com/compose/compose-file/#ipv4_address-ipv6_address",
           "examples": ["172.33.1.4"],
           "pattern": "^(?:[0-9]{1,3}.){3}[0-9]{1,3}$"
+        },
+        "cap_add": {
+          "type": "array",
+          "description": "Add container capabilities. See https://docs.docker.com/compose/compose-file/#cap_add-cap_drop",
+          "items": {
+            "type": "string",
+            "description": "A valid docker capability key. See https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities",
+            "examples": ["NET_ADMIN", "SYS_ADMIN"]
+          }
+        },
+        "cap_drop": {
+          "type": "array",
+          "description": "Drop container capabilities. See https://docs.docker.com/compose/compose-file/#cap_add-cap_drop",
+          "items": {
+            "type": "string",
+            "description": "A valid docker capability key. See https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities",
+            "examples": ["NET_ADMIN", "SYS_ADMIN"]
+          }
+        },
+        "network_mode": {
+          "type": "string",
+          "description": "Connect this DNP to a specific network. See https://docs.docker.com/engine/reference/run/#network-settings",
+          "examples": ["bridge", "host", "none"]
+        },
+        "command": {
+          "type": "string",
+          "description": "Override the default command. See https://docs.docker.com/compose/compose-file/#command",
+          "examples": ["bundle exec thin -p 3000"]
         }
       }
     },
@@ -297,7 +357,7 @@
     },
     "license": {
       "type": "string",
-      "title": "DNP's License",
+      "description": "DNP's License",
       "examples": ["GPL-3.0"]
     }
   }
