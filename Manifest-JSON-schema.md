@@ -1,9 +1,16 @@
 ```json
 {
+  "meta:license": [
+    "Copyright 2017 Adobe Systems Incorporated. All rights reserved.",
+    "This file is licensed to you under the Apache License, Version 2.0 (the 'License');",
+    "you may not use this file except in compliance with the License. You may obtain a copy",
+    "of the License at http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "meta:status": "Stable",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "http://example.com/root.json",
+  "$id": "https://github.com/dappnode/DAppNode/raw/schema/manifest.schema.json",
   "type": "object",
-  "title": "DAppNode manifest schema",
+  "title": "DAppNode package (DNP) manifest",
   "required": [
     "name",
     "version",
@@ -13,6 +20,7 @@
     "image",
     "license"
   ],
+  "description": "The DAppNode package (DNP) defines all the necessary information for a DAppNode to understand this DNP:\n - IPFS of BZZ hashes to download the DNP docker image \n - Docker related data to configure and run its container \n - Metadata to be shown in the Admin UI",
   "properties": {
     "name": {
       "type": "string",
@@ -41,7 +49,7 @@
     "type": {
       "type": "string",
       "description": "Type of the DNP. Must be one these types",
-      "examples": ["dncore"],
+      "examples": ["dncore", "service"],
       "pattern": "^(dncore|service|library)$"
     },
     "chain": {
@@ -59,7 +67,7 @@
         "path": {
           "type": "string",
           "description": "Filename of the DNP image",
-          "examples": ["ipfs.dnp.dappnode.eth_0.2.0.tar.xz"]
+          "examples": ["\"ipfs.dnp.dappnode.eth_0.2.0.tar.xz\""]
         },
         "hash": {
           "type": "string",
@@ -76,65 +84,57 @@
         "volumes": {
           "type": "array",
           "description": "DNP volume mappings",
+          "examples": [
+            "[\"/var/run/docker.sock:/var/run/docker.sock\", \"/usr/src/dappnode/config:/usr/src/app/config:ro\", \"ipfsdnpdappnodeeth_data:/data/ipfs\"]"
+          ],
           "items": {
             "type": "string",
-            "description": "Docker volumes short syntax HOST:CONTAINER:ro mapping. See https://docs.docker.com/compose/compose-file/#volumes",
-            "examples": [
-              "/var/run/docker.sock:/var/run/docker.sock",
-              "/usr/src/dappnode/config:/usr/src/app/config:ro",
-              "ipfsdnpdappnodeeth_data:/data/ipfs"
-            ],
-            "pattern": "^[^s\\]+:/[^s\\]+$"
+            "description": "Docker volumes short syntax HOST:CONTAINER:ro mapping. See https://docs.docker.com/compose/compose-file/#volumes"
           }
         },
         "external_vol": {
           "type": "array",
           "description": "DNP external volume mappings, volumes have been created outside of this DNP's compose",
+          "examples": [
+            "[\"dncore_ethchaindnpdappnodeeth_data:/app/.ethchain:ro\"]",
+            "[\"nginxproxydnpdappnodeeth_vhost.d:/etc/nginx/vhost.d\", \"nginxproxydnpdappnodeeth_html:/usr/share/nginx/html\"]"
+          ],
           "items": {
             "type": "string",
-            "description": "Docker volumes short syntax HOST:CONTAINER:ro mapping. See https://docs.docker.com/compose/compose-file/#external",
-            "examples": [
-              "dncore_ethchaindnpdappnodeeth_data:/app/.ethchain:ro",
-              "nginxproxydnpdappnodeeth_vhost.d:/etc/nginx/vhost.d",
-              "nginxproxydnpdappnodeeth_html:/usr/share/nginx/html"
-            ],
-            "pattern": "^[^s\\]+:/[^s\\]+$"
+            "description": "Docker volumes short syntax HOST:CONTAINER:ro mapping. See https://docs.docker.com/compose/compose-file/#external"
           }
         },
         "ports": {
           "type": "array",
           "description": "DNP port mappings",
+          "examples": [
+            "[\"1194:1194/udp\", \"8090:3000/udp\"]",
+            "[\"4001/udp\", \"4001/tcp\"]",
+            "[\"4001\"]"
+          ],
           "items": {
             "type": "string",
-            "description": "Docker ports short syntax HOST:CONTAINER/protocol. See https://docs.docker.com/compose/compose-file/#ports",
-            "examples": ["1194:1194/udp", "4001/udp", "4001/tcp", "4001"]
+            "description": "Docker ports short syntax HOST:CONTAINER/protocol. See https://docs.docker.com/compose/compose-file/#ports"
           }
         },
         "environment": {
           "type": "array",
           "description": "DNP environment variables. You must declare all ENVs even if they are empty.",
+          "examples": [
+            "[\"RACK_ENV=development\", \"SHOW=true\", \"EXTRA_OPTS=\", \"EMPTY_ENV\"]"
+          ],
           "items": {
             "type": "string",
-            "description": "Docker environment variables in array form. See https://docs.docker.com/compose/compose-file/#environment",
-            "examples": [
-              "RACK_ENV=development",
-              "SHOW=true",
-              "EXTRA_OPTS=",
-              "EMPTY_ENV"
-            ]
+            "description": "Docker environment variables in array form. See https://docs.docker.com/compose/compose-file/#environment"
           }
         },
         "labels": {
           "type": "array",
           "description": "Labels to be added to the DNP's docker container.",
+          "examples": ["[\"eth.dappnode.dnp.my-dnp.developer=Awesome_Name\"]"],
           "items": {
             "type": "string",
-            "description": "Use reverse-DNS notation to prevent label conflicts. See https://docs.docker.com/compose/compose-file/#labels-2",
-            "examples": [
-              "com.example.description=Accounting webapp",
-              "com.example.department=Finance",
-              "com.example.label-with-empty-value"
-            ]
+            "description": "Use reverse-DNS notation to prevent label conflicts. See https://docs.docker.com/compose/compose-file/#labels-2"
           }
         },
         "privileged": {
@@ -162,36 +162,46 @@
         "cap_add": {
           "type": "array",
           "description": "Add container capabilities. See https://docs.docker.com/compose/compose-file/#cap_add-cap_drop",
+          "examples": ["[\"NET_ADMIN\", \"SYS_ADMIN\"]", "[\"ALL\"]"],
           "items": {
             "type": "string",
-            "description": "A valid docker capability key. See https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities",
-            "examples": ["NET_ADMIN", "SYS_ADMIN"]
+            "description": "A valid docker capability key. See https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities"
           }
         },
         "cap_drop": {
           "type": "array",
           "description": "Drop container capabilities. See https://docs.docker.com/compose/compose-file/#cap_add-cap_drop",
+          "examples": ["[\"NET_ADMIN\", \"SYS_ADMIN\"]"],
           "items": {
             "type": "string",
-            "description": "A valid docker capability key. See https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities",
-            "examples": ["NET_ADMIN", "SYS_ADMIN"]
+            "description": "A valid docker capability key. See https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities"
           }
         },
         "network_mode": {
           "type": "string",
           "description": "Connect this DNP to a specific network. See https://docs.docker.com/engine/reference/run/#network-settings",
-          "examples": ["bridge", "host", "none"]
+          "examples": ["\"bridge\"", "\"host\"", "\"none\""]
         },
         "command": {
           "type": "string",
           "description": "Override the default command. See https://docs.docker.com/compose/compose-file/#command",
-          "examples": ["bundle exec thin -p 3000"]
+          "examples": ["\"bundle exec thin -p 3000\""]
         }
       }
     },
     "dependencies": {
-      "type": "string",
+      "type": "object",
       "description": "DNP dependencies. Must be an object where the keys are the DNP's ENS. The values must be a semantic range ('0.2.0', '^0.2.1', '*', 'latest', '/ipfs/QmWwMb3XhuCH6JnCF6m6EQzA4mW9pHHtg7rqAfhDr2ofi8')",
+      "examples": [
+        {
+          "bitcoin.dnp.dappnode.eth": "^0.1.2",
+          "swarm.dnp.dappnode.eth": "latest"
+        },
+        {
+          "only-for-dev-1.dappnode.eth": "/ipfs/QmYjtig7VJQ6XsnUjqqJvj7QaMcCAwtrgNdahSiFofrE7o",
+          "only-for-dev-2.dappnode.eth": "/ipfs/zdj7WWeQ43G6JJvLWQWZpyHuAMq6uYWRjkBXFad11vE2LHhQ7"
+        }
+      ],
       "patternProperties": {
         "^(.*)$": {
           "type": "string",
@@ -215,28 +225,28 @@
           "type": "string",
           "description": "Will be shown before installing the DNP",
           "examples": [
-            "You must set the PASSWORD ENV before installing the DNP in order for the setup to work correctly."
+            "\"You must set the PASSWORD ENV before installing the DNP in order for the setup to work correctly.\""
           ]
         },
         "onUpdate": {
           "type": "string",
           "description": "Will be shown before updating the DNP, not in the first installation",
           "examples": [
-            "Your VPN connection will be lost when the VPN finalizes updating. Leave 1-2 minutes after executing the update and then reconnect and refresh this site."
+            "\"Your VPN connection will be lost when the VPN finalizes updating. Leave 1-2 minutes after executing the update and then reconnect and refresh this site.\""
           ]
         },
         "onReset": {
           "type": "string",
           "description": "Will be shown before reseting the DNP",
           "examples": [
-            "You MUST properly close your open channels before stopping this DNP or you may lose your funds."
+            "\"You MUST properly close your open channels before reseting this DNP or you may lose your funds.\""
           ]
         },
         "onRemove": {
           "type": "string",
           "description": "Filename of the DNP image",
           "examples": [
-            "You MUST properly close your open channels before stopping this DNP or you may lose your funds."
+            "\"You MUST properly close your open channels before stopping this DNP or you may lose your funds.\""
           ]
         }
       }
@@ -252,19 +262,19 @@
           "from": {
             "type": "string",
             "description": "Semver range, show this message when a user updates this DNP FROM a version that satisfies this range.",
-            "examples": ["0.1.x", "^0.2.0"]
+            "examples": ["\"0.1.x\"", "\"^0.2.0\""]
           },
           "to": {
             "type": "string",
             "description": "Semver range, show this message when a user updates this DNP TO a version that satisfies this range.",
             "default": "*",
-            "examples": ["0.1.x", "^0.2.0", "*"]
+            "examples": ["\"0.1.x\"", "\"^0.2.0\"", "\"*\""]
           },
           "message": {
             "type": "string",
             "description": "Alert message to be shown when the from and to ranges are satisfied.",
             "examples": [
-              "Major update to OpenVPN: This update breaks compatibility with the last VPN version. Please read the migration guide at: https://migration020.dappnode.io"
+              "\"Major update to OpenVPN: This update breaks compatibility with the last VPN version. Please read the migration guide at: https://migration020.dappnode.io\""
             ]
           }
         }
@@ -281,12 +291,15 @@
     "contributors": {
       "type": "array",
       "description": "Contributing authors of this DNP",
+      "examples": [
+        [
+          "Michael First <developerHanlder@project.io> (https://github.com/developerHanlder)",
+          "Michael Second <developerHanlder@project.io> (https://github.com/developerHanlder)"
+        ]
+      ],
       "items": {
         "type": "string",
         "description": "Contributor author. Must follow the structure `${name} <${email}> (${githubUserLink})`",
-        "examples": [
-          "Firstname Secondname <developerHanlde@project.io> (https://github.com/developerHanlde)"
-        ],
         "pattern": "^(.*)$"
       }
     },
@@ -306,22 +319,22 @@
         "homepage": {
           "type": "string",
           "description": "Url to an informative homepage for this DNP. Should be a README or landing website.",
-          "examples": ["https://github.com/dappnode/DNP_IPFS#readme"]
+          "examples": ["\"https://github.com/dappnode/DNP_IPFS#readme\""]
         },
         "ui": {
           "type": "string",
           "description": "Url to this DNP's DAppNode local UI.",
-          "examples": ["http://ipfs.dappnode:5001/webui"]
+          "examples": ["\"http://ipfs.dappnode:5001/webui\""]
         },
         "api": {
           "type": "string",
           "description": "Url to this DNP's DAppNode local HTTP API endpoint.",
-          "examples": ["http://ipfs.dappnode:5001/api/v0"]
+          "examples": ["\"http://ipfs.dappnode:5001/api/v0\""]
         },
         "gateway": {
           "type": "string",
           "description": "Url to this DNP's DAppNode local gateway.",
-          "examples": ["http://ipfs.dappnode:8080/ipfs"]
+          "examples": ["\"http://ipfs.dappnode:8080/ipfs\""]
         }
       }
     },
@@ -332,15 +345,15 @@
       "properties": {
         "type": {
           "type": "string",
-          "examples": ["git"]
+          "examples": ["\"git\""]
         },
         "url": {
           "type": "string",
-          "examples": ["https://github.com/dappnode/DNP_IPFS.git"]
+          "examples": ["\"https://github.com/dappnode/DNP_IPFS.git\""]
         },
         "directory": {
           "type": "string",
-          "examples": ["packages/react-dom"]
+          "examples": ["\"packages/react-dom\""]
         }
       }
     },
@@ -351,7 +364,7 @@
       "properties": {
         "url": {
           "type": "string",
-          "examples": ["https://github.com/dappnode/DNP_IPFS/issues"]
+          "examples": ["\"https://github.com/dappnode/DNP_IPFS/issues\""]
         }
       }
     },
