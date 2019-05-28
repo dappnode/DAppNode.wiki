@@ -1,11 +1,6 @@
 ```json
 {
-  "meta:license": [
-    "Copyright 2017 Adobe Systems Incorporated. All rights reserved.",
-    "This file is licensed to you under the Apache License, Version 2.0 (the 'License');",
-    "you may not use this file except in compliance with the License. You may obtain a copy",
-    "of the License at http://www.apache.org/licenses/LICENSE-2.0"
-  ],
+  "meta:license": ["GNU General Public License v3.0"],
   "meta:status": "Stable",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://github.com/dappnode/DAppNode/raw/schema/manifest.schema.json",
