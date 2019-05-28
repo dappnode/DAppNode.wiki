@@ -1,6 +1,6 @@
-# DAppNode Migration guide to v0.2.0  
+# DAppNode Migration guide to v0.2.x  
 
-DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That is why we are releasing DAppNode v0.2.0, which includes a switch from L2TP to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
+DAppNode is continuously evolving to enhance the performance, security, and privacy delivered to #nodlers. That is why we are releasing DAppNode v0.2.x, which includes a switch from L2TP to OpenVPN. This is a more convenient VPN scheme for DAppNode users. 
 
 We are committed to making the user experience as easy as possible. By following this guide you will be able to upgrade without any troubles despite the major change that breaks compatibility with the current VPN system.
 
@@ -11,8 +11,8 @@ We are committed to making the user experience as easy as possible. By following
 ## Quick guide
 Refer to the sections below for more detailed information
 
-1. Get an OpenVPN client for your machine (see [recommended clients and download links below](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#step-1-install-an-openvpn-client)). **If you usually connect via WIFI and do not use the VPN you can skip this step.**
-2. Execute the migration (either through the [Admin UI hitting the "Update" button](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-2-connected-through-vpn) connected [via WIFI](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-1-via-wifi-hotspot-no-vpn-connection) or VPN; or [via script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh) connecting via ssh or directly with a keyboard screen to your console)
+1. Get an OpenVPN client for your machine (see [recommended clients and download links below](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#step-1-install-an-openvpn-client)). **If you usually connect via WIFI and do not use the VPN you can skip this step.**
+2. Execute the migration (either through the [Admin UI hitting the "Update" button](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#method-2-connected-through-vpn) connected [via WIFI](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#method-1-via-wifi-hotspot-no-vpn-connection) or VPN; or [via script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh) connecting via ssh or directly with a keyboard screen to your console)
 3. Allow some minutes to complete the installation. Please note that :warning: **The update progress indicator will never show the end of the update. Since a new VPN package will be installed, the current VPN connection will be lost and the Admin UI will stop refreshing. Allow for a couple of minutes after this happens to make sure all packages are installed correctly and proceed to the next step** :warning:
 
 4. Connect to your machine via a) ssh (if you do not have physical access to your DAppNode) b) WIFI Hotspot (if you have access to your physical machine) c) connecting a keyboard and a screen to your DAppNode and logging in.
@@ -20,7 +20,7 @@ Refer to the sections below for more detailed information
 6. Double click the credentials file you just obtained in the previous step.
 7. Your OpenVPN client will import the file and you can already click in "connect".
 8. Once connected you can type http://my.dappnode to access the UI. If you do not see the complete interface just refresh the screen -the old interface might be in cache! 
-9. Welcome to your DAppNode v0.2.0! 
+9. Welcome to your DAppNode v0.2.x! 
 
 
 
@@ -38,15 +38,15 @@ You can skip this step if you use the connection via the WIFI hotspot.
 - [Android](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Android) guide - [OpenVPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn) client
 - [Linux](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Linux) guide - It's natively included in recent versions.
 
-### Step 2: How to upgrade to DAppNode v0.2.0 (OpenVPN)
+### Step 2: How to upgrade to DAppNode v0.2.x (OpenVPN)
 
 Now that you already have your OpenVPN client you are ready to update your DAppNode and receive your new OpenVPN credentials, in case you use them. If not you can go on connecting to your DAppNode via WIFI. You have three methods to upgrade and regain access to your DAppNode with OpenVPN if you use it:
 
 There are three methods depending on your level of comfort or your setup:
 
-1. [Without VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-1-via-wifi-hotspot-no-vpn-connection). The easiest way if you can connect to your DAppNode via the built-in WIFI hotspot.
-2. [Through VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-2-connected-through-vpn). **The standard way if you connect through a client device**.
-3. [Via Script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh). If you are comfortable with the terminal/command line, and have physical or ssh access to your server. **This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room](https://riot.dappnode.io) before.**
+1. [Without VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#method-1-via-wifi-hotspot-no-vpn-connection). The easiest way if you can connect to your DAppNode via the built-in WIFI hotspot.
+2. [Through VPN](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#method-2-connected-through-vpn). **The standard way if you connect through a client device**.
+3. [Via Script](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#method-3-via-script-with-physical-access-or-via-ssh). If you are comfortable with the terminal/command line, and have physical or ssh access to your server. **This option is the least recommended one and reserved for advanced users, as the last option, still we kindly suggest that you contact us in our [Riot room](https://riot.dappnode.io) before.**
 
 #### Method 1: via WIFI hotspot (No VPN Connection)
 
@@ -72,7 +72,7 @@ To prevent man in the middle attacks this file is sent encrypted and decrypted i
 
 ![](https://i.imgur.com/Dhy9dd5.png)
 
-In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#i-cant-access-the-credentials-otp-web-link-to-download-the-ovpn-file)
+In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#i-cant-access-the-credentials-otp-web-link-to-download-the-ovpn-file)
 
 * Download the file, double click on it and you will be connected to your new OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
@@ -94,7 +94,7 @@ You can do this directly over your server connecting a keyboard and a screen or 
 
 ![](https://i.imgur.com/Dhy9dd5.png)
 
-In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.0-(OpenVPN)#i-cant-access-the-credentials-otp-web-link-to-download-the-ovpn-file)
+In case you have problems accessing check that you have the ports of the router open: [I can’t access the credentials OTP web link to download the .ovpn file](https://github.com/dappnode/DAppNode/wiki/DAppNode-Migration-guide-to-v0.2.x-(OpenVPN)#i-cant-access-the-credentials-otp-web-link-to-download-the-ovpn-file)
 
 * Download the file, double click it and you will be connected to your newly added OpenVPN profile (provided that you already have installed your OpenVPN client in step 1).
 
@@ -112,15 +112,15 @@ The new VPN package has not finished the installation and it is not running yet,
 
 ```
 root@DAppNode:# docker ps --format "{{.Image}}"
-wifi.dnp.dappnode.eth:0.2.0
-ipfs.dnp.dappnode.eth:0.2.0
-wamp.dnp.dappnode.eth:0.2.0
-admin.dnp.dappnode.eth:00.2.0
-dappmanager.dnp.dappnode.eth:0.2.0
-bind.dnp.dappnode.eth:0.2.0
-ethchain.dnp.dappnode.eth:0.2.0
-vpn.dnp.dappnode.eth:0.2.0
-ethforward.dnp.dappnode.eth:0.2.0
+wifi.dnp.dappnode.eth:0.2.x
+ipfs.dnp.dappnode.eth:0.2.x
+wamp.dnp.dappnode.eth:0.2.x
+admin.dnp.dappnode.eth:0.2.x
+dappmanager.dnp.dappnode.eth:0.2.x
+bind.dnp.dappnode.eth:0.2.x
+ethchain.dnp.dappnode.eth:0.2.x
+vpn.dnp.dappnode.eth:0.2.x
+ethforward.dnp.dappnode.eth:0.2.x
 ```
 
 #### I can't access the credentials OTP web link to download the .ovpn file
@@ -155,4 +155,4 @@ docker exec -ti DAppNodeCore-vpn.dnp.dappnode.eth vpncli get dappnode_admin
 Make sure you have the network-manager-openvpn and network-manager-openvpn-gnome packages installed. See instructions for [Linux here](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide#Linux).
 
 
-The complete user guide of DAppNode v0.2.0 can be found [here](https://docs.dappnode.io).
+The complete user guide of DAppNode v0.2.x can be found [here](https://docs.dappnode.io).
