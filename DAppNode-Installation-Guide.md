@@ -119,7 +119,7 @@ To install all the above prerequisites, execute the command below in the termina
 If you already have the dependencies installed or you want to install them on your own you can skip this step.
 
 ```
-sudo wget -O - https://prerequisites.dappnode.io  | sudo bash
+wget -qO - https://prerequisites.dappnode.io  | sudo bash
 ```
 
 ### Install DAppNode
@@ -127,13 +127,13 @@ sudo wget -O - https://prerequisites.dappnode.io  | sudo bash
 Run the following command to install DAppNode:
 
 ```
-sudo wget -O - https://installer.dappnode.io | sudo bash
+wget -qO - https://installer.dappnode.io | sudo bash
 ```
 
 If you have a static IP and want to set it up right from the connection, run the command below, which includes a variable for your static IP. The majority of users will not need to add that as dynamic IPs are the most common. 
 
 ```
-sudo wget -O - https://installer.dappnode.io | sudo STATIC_IP="your static IP" bash
+wget -qO - https://installer.dappnode.io | sudo STATIC_IP="your static IP" bash
 
 ```
 
@@ -148,9 +148,15 @@ Please, after installation be aware that the ethereum blockchain will take some 
 If you are experiencing any problem or just want to make sure you are running the latest DAppNode versions, execute this command in the DAppNode terminal. This will update the core packages to the latest versions without erasing any data from your volumes.
 
 ```
-sudo wget -O - https://installer.dappnode.io | sudo UPDATE=true bash
+wget -qO - https://installer.dappnode.io | sudo UPDATE=true bash
 ```
 
+### How to uninstall DAppNode
+
+This command will uninstall DAppNode components (but not docker et al.):
+```
+wget -qO - https://uninstaller.dappnode.io  |  sudo bash
+```
 ## Enter your DAppNode!
 
 Connect to your DAppNode through VPN and navigate to [my.dappnode](http://my.dappnode) to access DAppNode's admin page. DAppNode's functionality will be limited until the Ethereum mainnet chain is synced.
