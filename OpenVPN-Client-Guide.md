@@ -89,7 +89,7 @@ The system will probably ask for your admin password to install the VPN configur
 Just open Tunnelblick in your MAC and click on Connect DAppNode.
 
 <p align="center">
-    <img src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/MAC6.png">
+    <img src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/mac6.png">
 </p>
 
 
@@ -105,25 +105,25 @@ Once connected you can already access http://my.dappnode with your new OpenVPN c
 The recommended OpenVPN client is OpenVPN Connect and you can download it [here](https://itunes.apple.com/us/app/openvpn-connect/id590379981?mt=8)
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios1.PNG">
+    <img width="300" src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/ios1.png">
 </p>
 
 Once you have installed it you can just scan the QR code and hit download:
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios4.jpg">
+    <img width="300" src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/ios4.png">
 </p> 
 
 and click in "Open in OpenVPN"
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios5.PNG">
+    <img width="300" src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/ios5.png">
 </p> 
 
 Tap the add button and name your connection
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios7.PNG">
+    <img width="300" src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/ios7.png">
 </p> 
 
 The phone will ask you permission for OpenVPN to add a configuration profile , please do.
@@ -131,16 +131,16 @@ The phone will ask you permission for OpenVPN to add a configuration profile , p
 And it is done, you can just connect to your new OpenVPN now
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios9.PNG">
+    <img width="300" src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/ios9.png">
 </p> 
   
-After a few seconds, you will see in the OopoenVPN interface that you are connected. You can either connect to your server through the OpoenVPN app or directly from the phone´s "VPN" menu in "Settings"
+After a few seconds, you will see in the OpenVPN interface that you are connected. You can either connect to your server through the OpenVPN app or directly from the phone´s "VPN" menu in "Settings"
 
 <p align="center">
-    <img width="300" src="https://github.com/dappnode/DAppNode/blob/OpenVPN-client-installation-instructions/doc/openvpn/ios10.PNG">
+    <img width="300" src="https://github.com/dappnode/DAppNode/blob/master/doc/openvpn/ios10.png">
 </p> 
 
-Once connected you can access http://my.admin.dnp.dappnode.eth with your new OpenVPN connection!
+Once connected you can access http://my.dappnode with your new OpenVPN connection!
 
 # Android
 
