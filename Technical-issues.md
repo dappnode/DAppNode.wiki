@@ -27,4 +27,5 @@ Effectively trapping the DAppNode in that versions because no core update is pos
 | ADMIN versions | DAPPMANAGER versions | Change |
 | ------------- | ------------- | ------ | 
 | 0.2.10      | 0.2.20, 0.2.21 | Changes in data structure, WAMP subscriptions and data validation
-| 0.2.9, <      | 0.2.19, <      |  |
+| 0.2.9      | 0.2.16 - 0.2.19 | dyndns migration, DAppNode identity is fetch from a different WAMP endpoint |
+| 0.2.8, < | 0.2.15, < |  |
