@@ -1,6 +1,6 @@
-# Known breaks
+## Known breaks
 
-## Repeated volume mappings
+### Repeated volume mappings
 
 When trying to do a core update from versions
 
@@ -22,7 +22,7 @@ Effectively trapping the DAppNode in that versions because no core update is pos
 
 **Cause**: DAPPMANAGER interprets docker volume paths slightly different than docker generating invalid docker-compose due to volume mapping repetition.
 
-# ADMIN <-> DAPPMANAGER compatibility table
+## ADMIN <-> DAPPMANAGER compatibility table
 
 | ADMIN versions | DAPPMANAGER versions | Change |
 | ------------- | ------------- | ------ | 
