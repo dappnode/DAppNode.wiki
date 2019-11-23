@@ -2,6 +2,8 @@
 
 ### Repeated volume mappings
 
+**Problem:**
+
 When trying to do a core update from versions
 
 ```
@@ -18,9 +20,14 @@ Command failed: docker-compose -f DNCORE/docker-compose-ethchain.yml up -d Dupli
 
 Effectively trapping the DAppNode in that versions because no core update is possible.
 
-**Solution**: Manually install DAPPMANAGER version `0.1.13` only, and afterwards, do a core update. Link to the DAPPMANAGER version to install http://my.dappnode/#/installer/%2Fipfs%2FQmUnBdxJBFxGhhM3ryLSgXwWaKpnjjFkcTHgfYuNdyuf65
+**Solution**: 
 
-**Cause**: DAPPMANAGER interprets docker volume paths slightly different than docker generating invalid docker-compose due to volume mapping repetition.
+1. Manually install DAPPMANAGER version `0.1.13`: http://my.dappnode/#/installer/%2Fipfs%2FQmUnBdxJBFxGhhM3ryLSgXwWaKpnjjFkcTHgfYuNdyuf65
+1. Do a core update:
+http://my.dappnode/#/installer/core.dnp.dappnode.eth
+
+**Cause**: 
+DAPPMANAGER interprets docker volume paths slightly different than docker generating invalid docker-compose due to volume mapping repetition.
 
 ## ADMIN <-> DAPPMANAGER compatibility table
 
