@@ -15,7 +15,11 @@ dappmanager.dnp.dappnode.eth: 0.2.12, commit: 4c04b7b7
 This error will happen
 
 ```
-Command failed: docker-compose -f DNCORE/docker-compose-ethchain.yml up -d Duplicate mount points: [ethchaindnpdappnodeeth_data:/root/.local/share/io.parity.ethereum:rw, ethchaindnpdappnodeeth_data:/root/.local/share/io.parity.ethereum:rw]
+Command failed: docker-compose -f DNCORE/docker-compose-ethchain.yml up -d Duplicate mount points:
+
+[ethchaindnpdappnodeeth_data:/root/.local/share/io.parity.ethereum:rw,
+
+ethchaindnpdappnodeeth_data:/root/.local/share/io.parity.ethereum:rw]
 ```
 
 Effectively trapping the DAppNode in that versions because no core update is possible.
