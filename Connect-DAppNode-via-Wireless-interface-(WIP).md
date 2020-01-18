@@ -3,8 +3,9 @@ By default DAppNode is connected via ethernet and uses first available wireless 
 1 Requirements
 Assuming you have connected DAppNode via ethernet, install the required packages:
 2 Identify
+```
 docker logs DAppNodeCore-wifi.dnp.dappnode.eth 2>/dev/null | grep "Attaching"
-
+```
     Attaching interface wlp2s0 to container
 
 3 Add interface
