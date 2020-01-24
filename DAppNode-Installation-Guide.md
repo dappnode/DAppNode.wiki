@@ -17,6 +17,7 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 If you do so the installation will erase all its content. See details below
 
 ⚠️⚠️⚠️
+
 ---
 
 # Minimum requirements
