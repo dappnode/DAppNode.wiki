@@ -1,4 +1,4 @@
-NOTE: This steps need to be reviewed in latest versions
+NOTE: This steps need to be reviewed in latest versions :warning: 
 
 By default DAppNode is connected via ethernet and uses first available wireless interface as a hotspot, so it can't be used to connect it. If you want to use such interface to connect your DAppNode follow this steps.
 
