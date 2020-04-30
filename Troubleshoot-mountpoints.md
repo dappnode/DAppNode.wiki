@@ -9,7 +9,7 @@ The recommended filesystem format is ext4, but you can also use FAT32.
 
 ## Disk not formatted
 
-Make sure your disk is formatted with a valid partition table and partitions. Use a utility like [gparted](https://gparted.org/) to accomplish that.
+Make sure your disk is formatted with a valid partition table and partitions. Use a utility like [gparted](https://gparted.org/) for Linux, or [AOMEI Partition Assistant](https://www.diskpart.com/) for Windows to accomplish that.
 
 ## Internal disks
 
