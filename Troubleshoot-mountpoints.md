@@ -13,4 +13,4 @@ Make sure your disk is formatted with a valid partition table and partitions. Us
 
 ## Internal disks
 
-If you added a disk internally in your DAppNode, it's not going to be mounted automatically, and you will need to configure it manually adding an entry in `/etc/fstab`. As a reference you can follow [this guide](https://medium.com/@sh.tsang/partitioning-formatting-and-mounting-a-hard-drive-in-linux-ubuntu-18-04-324b7634d1e0)
+If you added a disk internally in your DAppNode (it's not USB connected),  it's not going to be mounted automatically, and you will need to configure it manually adding an entry in `/etc/fstab`. As a reference you can follow [this guide](https://medium.com/@sh.tsang/partitioning-formatting-and-mounting-a-hard-drive-in-linux-ubuntu-18-04-324b7634d1e0)
