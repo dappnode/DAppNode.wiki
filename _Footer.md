@@ -5,7 +5,7 @@
 ## Minimum requirements
 
 * Raspberry model: 4, 3B+
-* Raspberry RAM: 8GB
+* Raspberry RAM: 8GB, 4GB
 * Micro SD free space:  8 or more
 * Connectivity to the Rpi
 
