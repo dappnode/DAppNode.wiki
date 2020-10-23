@@ -16,8 +16,8 @@
 4. Insert the microSD into the Rpi.
 5. Switch on the Rpi and wait for the startup process.
 6. Login with: 
- * user: *dappnode*
- * password: *dappnodepi*
+ * **user**: *dappnode*
+ * **password**: *dappnodepi*
 7. DAppnode installation.
 
 ## DAppNode Installation
