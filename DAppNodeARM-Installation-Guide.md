@@ -1,4 +1,3 @@
-***
 # Rpi ISO and DAppNode guide
 
 
@@ -11,7 +10,7 @@
 
 ## Installation of the ISO image
 
-1. First download the file “DAppNodeARM.img.gz/zip” from [here](https://github.com/dappnode/DAppNode/releases/tag/v0.2.39)
+1. First download the file `DAppNodeARM.img.gz/zip` from [here](https://github.com/dappnode/DAppNode/releases/tag/v0.2.39)
 2. Unzip the file.
 3. Write the image into the microSD. To do that, there are different tools such as Raspberry [pi imager](https://www.raspberrypi.org/downloads/) and Rufus.
 4. Insert the microSD into the Rpi.
