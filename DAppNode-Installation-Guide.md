@@ -143,7 +143,7 @@ wget -qO - https://installer.dappnode.io | sudo STATIC_IP="your static IP" bash
 
 When the installation is done and is successful, be it  you can connect to your DAppNode by downloading the .ovpn file that you will be able to download from the link / QR show at the end of the installation, just double click in it to open it with a compatible OpenVPN client. Here you have the [recommended ones and connection instructions](https://github.com/dappnode/DAppNode/wiki/OpenVPN-Client-Guide)
 
-⚠️ Note that for the ovpn to be correctly downloaded from the link given you will need to have the TCP port 8090 opened and that the default port to connect via OpenVPN is 1194 UDP. UPnP should have opened them for you if your router has UPnP enabled, if not you will have to open them manually ⚠️
+⚠️ Note that for the ovpn to be correctly downloaded from the link given you will need to have the TCP port 8092 opened and that the default port to connect via OpenVPN is 1194 UDP. UPnP should have opened them for you if your router has UPnP enabled, if not you will have to open them manually ⚠️
 
 Please, after installation be aware that the ethereum blockchain will take some time to synchronize and you will not be able to perform most actions before that.
 
