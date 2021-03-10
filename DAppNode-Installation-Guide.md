@@ -6,7 +6,8 @@ While you can run DAppNode on a Virtual Private Server (VPS), we **highly encour
 
 1. [How to install DAppNode from an ISO (clean installation)](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#how-to-install-dappnode-from-an-iso)
 2. [How to install DAppNode on your Debian Server 9/10](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#installation-via-installer-script)
-3. [How to restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#how-to-restore-an-installed-dappnode-to-the-latest-version)
+3. [How to install DAppNode on your Raspberry Pi 4](https://github.com/dappnode/DAppNode/wiki/DAppNodeARM-Installation-Guide)
+4. [How to restore an installed DAppNode to the latest version](https://github.com/dappnode/DAppNode/wiki/DAppNode-Installation-Guide#how-to-restore-an-installed-dappnode-to-the-latest-version)
 
 ---
 
