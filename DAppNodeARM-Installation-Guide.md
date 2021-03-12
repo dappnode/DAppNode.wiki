@@ -33,4 +33,10 @@ In order to interact with the Rpi in some way there are 2 main options:
 1. Using the Rpi via ssh: first, you will have to set some requirements, following this [tutorial](https://magpi.raspberrypi.org/articles/ssh-remote-control-raspberry-pi). As well as setting the Rpi IP static, as is shown in the following [tutorial](https://www.ionos.com/digitalguide/server/configuration/provide-raspberry-pi-with-a-static-ip-address/).
 2. Using the RPpi via HDMI: you will have to have an extra mouse and keyboard, as well an HDMI and a monitor.
 
+Few tips regarding using external SSD on your RPI4:
+
+1. Check out our guide on mounting and using external disk with docker [here](https://github.com/dappnode/DAppNode/wiki/Mount-docker-data-on-a-different-SSD).
+2. You may run into issues with some disk enclosures so be sure to check out [this](https://www.raspberrypi.org/forums/viewtopic.php?t=245931).
+
+
 ### **Questions?** Reach out to us in the [Discourse Forum](https://discourse.dappnode.io/).
