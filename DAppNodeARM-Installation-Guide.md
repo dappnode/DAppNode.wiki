@@ -22,8 +22,8 @@
 
 ## DAppNode Installation
 
-1. Before proceding with the DAppNode installation you must have internet connection, the best option is to have wired internet connection. If not possible follow this [tutorial](https://raspberrypihq.com/how-to-connect-your-raspberry-pi-to-wifi/#:~:text=To%20tell%20the%20Raspberry%20Pi,conf.&text=Remember%20to%20replace%20this%20with,Ctrl%2BX%20followed%20by%20Y.) to setup your connection from the command line.
-2. Once the ISO has been successfully installed, is time to install DAppNode. In the terminal run the command: `sudo dappnodepi-install`
+1. Before proceeding with the DAppNode installation you must have internet connection, the best option is to have a wired internet connection. If not possible follow this [tutorial](https://raspberrypihq.com/how-to-connect-your-raspberry-pi-to-wifi/#:~:text=To%20tell%20the%20Raspberry%20Pi,conf.&text=Remember%20to%20replace%20this%20with,Ctrl%2BX%20followed%20by%20Y.) to setup your connection from the command line.
+2. Once the ISO has been successfully installed, its time to install DAppNode. In the terminal run the command: `sudo dappnodepi-install`
 3. **Congratulations!** You are done, your DAppNode is installed in your Rpi.
 
 ## Helpful tips:
