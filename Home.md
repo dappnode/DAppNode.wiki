@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://docs.dappnode.io/user/quick-start/Core/installation">
-    <img width="300" height="87" src="https://github.com/dappnode/DAppNode/raw/master/doc/DappnodeInstall.png">
+    <img width="600" height="174" src="https://raw.githubusercontent.com/dappnode/DAppNode/master/doc/DappnodeInstallButton_new-color.png">
   </a>
 </p>
 
